@@ -12,7 +12,7 @@
 
 # Literature
 - [Key Reviews & Methodology Papers](Key-Reviews-&-Methodology-Papers)
-- [Citation-Managers](Citation Managers)
+- [Citation Managers](Citation-Managers)
 
 # Tools
 - [Visualization Tools](Visualization-Tools)
