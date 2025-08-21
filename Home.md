@@ -2,11 +2,11 @@ Welcome to the General-Info wiki!
 
 # Lab members
 ## PIs/postdocs
-- Gytis Dudas
+- [Gytis Dudas](Gytis Dudas)
   - Office no:
   - Email:
   - Class / Interest: Dry Lab 
-- Miglė Gabrielaitė
+- [Miglė Gabrielaitė](Miglė Gabrielaitė)
   - Office no:
   - Email:
   - Class / Interest:
