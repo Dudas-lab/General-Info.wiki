@@ -1,11 +1,15 @@
 **This page is dedicated to dry lab help.**
 
 # Getting started
-## Linux subsystems
-## Conda
-## Using HPC servers
-### Setting up SSH keys
-### Basics of working on a server
+<h3>Linux subsystems</h3>
+<h3>Conda</h3>
+<h3>Using HPC servers</h3>
+<details>
+<summary>Click to expand</summary>
+<h4>Setting up SSH keys</h4>
+<h4>Basics of working on a server</h4>
+</details>
+
 
 # Tools
 ## Visualization Tools
