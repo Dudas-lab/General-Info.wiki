@@ -1,4 +1,14 @@
 # **Main categories**
+
+
+<details>
+<summary><h1><a href="Home">Home</a></h1></summary>
+</details>
+
+<details>
+<summary><h1><a href="Wet-lab">Wet Lab</a></h1></summary>
+</details>
+
 <details>
 <summary><h1><a href="Dry-lab">Dry Lab</a></h1></summary>
 
