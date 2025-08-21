@@ -10,7 +10,7 @@ Welcome to the General-Info wiki!
   - Office no:
   - Email:
   - Class / Interest:
-- Milda Norkienė
+- [Milda Norkienė](Milda-Norkienė)
   - Office no:
   - Email:
   - Class / Interest:
