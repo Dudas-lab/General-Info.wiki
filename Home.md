@@ -3,25 +3,62 @@ Welcome to the General-Info wiki!
 # Lab members
 ## PIs/postdocs
 - Gytis Dudas
+  - Office no:
+  - Email:
+  - Class / Interest: Dry Lab 
 - Miglė Gabrielaitė
+  - Office no:
+  - Email:
+  - Class / Interest:
 - Milda Norkienė
+  - Office no:
+  - Email:
+  - Class / Interest:
 
 ## PhD students
 - Martynas Smičius (GD)
+  - Office no:
+  - Email:
+  - Class / Interest:
 - Emre Mert Asar (GD)
+  - Office no:
+  - Email:
+  - Class / Interest:
 - Monika Repšytė (MN)
+  - Office no:
+  - Email:
+  - Class / Interest:
 
 ## MSc students
 - Indrė Blagnytė (GD)
+  - Email:
+  - Class / Interest:
 - Aistė Židonytė (GD)
+  - Email:
+  - Class / Interest:
 - Miglė Kazlauskaitė (GD)
+  - Email:
+  - Class / Interest:
 
 ## BSc students
 - Andrius Zimnickas (GD)
+  - Email:
+  - Class / Interest:
 - Eglė Mašauskaitė (GD)
+  - Email:
+  - Class / Interest:
 - Aušrinė Žvriblytė (GD)
+  - Email:
+  - Class / Interest:
 - Matas Mikulskis (MN/MR)
+  - Email:
+  - Class / Interest:
 - Lukas Beržinis (MG)
+  - Email:
+  - Class / Interest:
 - Idas Jasaitis (MG)
+  - Email:
+  - Class / Interest:
+
 
 # Lab rules
