@@ -1,4 +1,4 @@
-**Main categories**
+# **Main categories**
 <details>
 <summary><h1><a href="Dry-lab">Dry Lab</a></h1></summary>
 
