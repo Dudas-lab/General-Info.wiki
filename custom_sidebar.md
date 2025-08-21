@@ -2,7 +2,7 @@
 
 <!-- HOME -->
 <details>
-<summary><h1><a href="Home">Home</a></h1></summary>
+<summary><h1>Home</h1></summary>
 
 <h1>Lab members</h1>
 
@@ -156,7 +156,7 @@
 
 <!-- WET LAB -->
 <details>
-<summary><h1><a href="Wet-lab">Wet Lab</a></h1></summary>
+<summary><h1>Wet Lab</h1></summary>
 This page is dedicated to wet lab help.
 
 <h2>Locations</h2>
@@ -190,7 +190,7 @@ This page is dedicated to wet lab help.
 
 <!-- DRY LAB -->
 <details>
-<summary><h1><a href="Dry-lab">Dry Lab</a></h1></summary>
+<summary><h1>Dry Lab</h1></summary>
 
 <h2>Getting started</h2>
 <ul>
