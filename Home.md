@@ -60,5 +60,19 @@ Welcome to the General-Info wiki!
   - Email:
   - Class / Interest:
 
+## Alumni
+### MSc students
+- Brygida Serebriakova (GD)
+- Linas Gasparavičius (GD)
+- Monika Repšytė (MN)
+
+### BSc students
+- Adriana Tulauskaitė (GD)
+- Arnoldas Girdauskas (GD)
+- Aistė Židonytė (GD)
+- Miglė Kazlauskaitė (GD)
+
+### lab assistants
+- Joris Balčiūnas (GD)
 
 # Lab rules
