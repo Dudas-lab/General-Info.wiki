@@ -1,4 +1,3 @@
-# Welcome to the General-Info wiki!
 ## **Main categories**
 
 <!-- HOME -->
