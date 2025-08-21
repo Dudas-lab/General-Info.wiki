@@ -1,88 +1,157 @@
-# **Main categories**
+# Welcome to the General-Info wiki!
+## **Main categories**
 
 
 <details>
 <summary><h1><a href="Home">Home</a></h1></summary>
-Welcome to the General-Info wiki!
+
 
 # Lab members
-## PIs/postdocs
-- [Gytis Dudas](Gytis-Dudas)
-  - Office no:
-  - Email:
-  - Class / Interest: Dry Lab 
-- [Miglė Gabrielaitė](Miglė-Gabrielaitė)
-  - Office no:
-  - Email:
-  - Class / Interest:
-- [Milda Norkienė](Milda-Norkienė)
-  - Office no:
-  - Email:
-  - Class / Interest:
-
-## PhD students
-- Martynas Smičius (GD)
-  - Office no:
-  - Email:
-  - Class / Interest:
-- Emre Mert Asar (GD)
-  - Office no:
-  - Email:
-  - Class / Interest:
-- Monika Repšytė (MN)
-  - Office no:
-  - Email:
-  - Class / Interest:
-
-## MSc students
-- Indrė Blagnytė (GD)
-  - Email:
-  - Class / Interest:
-- Aistė Židonytė (GD)
-  - Email:
-  - Class / Interest:
-- Miglė Kazlauskaitė (GD)
-  - Email:
-  - Class / Interest:
-
-## BSc students
-- Andrius Zimnickas (GD)
-  - Email:
-  - Class / Interest:
-- Eglė Mašauskaitė (GD)
-  - Email:
-  - Class / Interest:
-- Aušrinė Žvriblytė (GD)
-  - Email:
-  - Class / Interest:
-- Matas Mikulskis (MN/MR)
-  - Email:
-  - Class / Interest:
-- Lukas Beržinis (MG)
-  - Email:
-  - Class / Interest:
-- Idas Jasaitis (MG)
-  - Email:
-  - Class / Interest:
-
-## Alumni
-### MSc students
-- Brygida Serebriakova (GD)
-- Linas Gasparavičius (GD)
-- Monika Repšytė (MN)
-
-### BSc students
-- Adriana Tulauskaitė (GD)
-- Arnoldas Girdauskas (GD)
-- Aistė Židonytė (GD)
-- Miglė Kazlauskaitė (GD)
-
-### lab assistants
-- Joris Balčiūnas (GD)
-
-# Lab rules
-
+<details>
+<summary><h2>PIs / Postdocs</h2></summary>
+<ul>
+  <li><a href="Gytis-Dudas">Gytis Dudas</a>
+    <ul>
+      <li>Office no:</li>
+      <li>Email:</li>
+      <li>Class / Interest: Dry Lab</li>
+    </ul>
+  </li>
+  <li><a href="Miglė-Gabrielaitė">Miglė Gabrielaitė</a>
+    <ul>
+      <li>Office no:</li>
+      <li>Email:</li>
+      <li>Class / Interest:</li>
+    </ul>
+  </li>
+  <li><a href="Milda-Norkienė">Milda Norkienė</a>
+    <ul>
+      <li>Office no:</li>
+      <li>Email:</li>
+      <li>Class / Interest:</li>
+    </ul>
+  </li>
+</ul>
 </details>
+
+<details>
+<summary><h2>PhD students</h2></summary>
+<ul>
+  <li>Martynas Smičius (GD)
+    <ul>
+      <li>Office no:</li>
+      <li>Email:</li>
+      <li>Class / Interest:</li>
+    </ul>
+  </li>
+  <li>Emre Mert Asar (GD)
+    <ul>
+      <li>Office no:</li>
+      <li>Email:</li>
+      <li>Class / Interest:</li>
+    </ul>
+  </li>
+  <li>Monika Repšytė (MN)
+    <ul>
+      <li>Office no:</li>
+      <li>Email:</li>
+      <li>Class / Interest:</li>
+    </ul>
+  </li>
+</ul>
+</details>
+
+<details>
+<summary><h2>MSc students</h2></summary>
+<ul>
+  <li>Indrė Blagnytė (GD)
+    <ul>
+      <li>Email:</li>
+      <li>Class / Interest:</li>
+    </ul>
+  </li>
+  <li>Aistė Židonytė (GD)
+    <ul>
+      <li>Email:</li>
+      <li>Class / Interest:</li>
+    </ul>
+  </li>
+  <li>Miglė Kazlauskaitė (GD)
+    <ul>
+      <li>Email:</li>
+      <li>Class / Interest:</li>
+    </ul>
+  </li>
+</ul>
+</details>
+
+<details>
+<summary><h2>BSc students</h2></summary>
+<ul>
+  <li>Andrius Zimnickas (GD)
+    <ul>
+      <li>Email:</li>
+      <li>Class / Interest:</li>
+    </ul>
+  </li>
+  <li>Eglė Mašauskaitė (GD)
+    <ul>
+      <li>Email:</li>
+      <li>Class / Interest:</li>
+    </ul>
+  </li>
+  <li>Aušrinė Žvriblytė (GD)
+    <ul>
+      <li>Email:</li>
+      <li>Class / Interest:</li>
+    </ul>
+  </li>
+  <li>Matas Mikulskis (MN/MR)
+    <ul>
+      <li>Email:</li>
+      <li>Class / Interest:</li>
+    </ul>
+  </li>
+  <li>Lukas Beržinis (MG)
+    <ul>
+      <li>Email:</li>
+      <li>Class / Interest:</li>
+    </ul>
+  </li>
+  <li>Idas Jasaitis (MG)
+    <ul>
+      <li>Email:</li>
+      <li>Class / Interest:</li>
+    </ul>
+  </li>
+</ul>
+</details>
+
+<details>
+<summary><h2>Alumni</h2></summary>
+
+<h3>MSc students</h3>
+<ul>
+  <li>Brygida Serebriakova (GD)</li>
+  <li>Linas Gasparavičius (GD)</li>
+  <li>Monika Repšytė (MN)</li>
+</ul>
+
+<h3>BSc students</h3>
+<ul>
+  <li>Adriana Tulauskaitė (GD)</li>
+  <li>Arnoldas Girdauskas (GD)</li>
+  <li>Aistė Židonytė (GD)</li>
+  <li>Miglė Kazlauskaitė (GD)</li>
+</ul>
+
+<h3>Lab Assistants</h3>
+<ul>
+  <li>Joris Balčiūnas (GD)</li>
+</ul>
+</details>
+
+<h1>Lab rules</h1>
 
 <details>
 <summary><h1><a href="Wet-lab">Wet Lab</a></h1></summary>
