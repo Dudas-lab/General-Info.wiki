@@ -5,4 +5,7 @@ Things to add:
 - diffrences between anaconda, bioconda, miniforge
 - setting up conda on linux
 - basic comands
--sdsad
+  - creating/removing environments
+  - downloading packages
+  - mamba
+- what to avoid (enviorment inside the enviorment and modifying base)
