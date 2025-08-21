@@ -1,4 +1,7 @@
 **Main categories**
+<details>
+<summary><h1><a href="Dry-lab">Dry Lab</a></h1></summary>
+
 # Getting started
 - [Linux subsystems](Linux-subsystems)
 - [Conda](Conda)
@@ -15,3 +18,4 @@
 # Tools
 - [Visualization Tools](Visualization-Tools)
 - [Workflow Managers](Workflow-Managers)
+</details>
