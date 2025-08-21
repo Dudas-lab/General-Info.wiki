@@ -1,12 +1,12 @@
 # Welcome to the General-Info wiki!
 ## **Main categories**
 
-
+<!-- HOME -->
 <details>
 <summary><h1><a href="Home">Home</a></h1></summary>
 
+<h1>Lab members</h1>
 
-# Lab members
 <details>
 <summary><h2>PIs / Postdocs</h2></summary>
 <ul>
@@ -153,50 +153,62 @@
 
 <h1>Lab rules</h1>
 
+</details> <!-- CLOSE HOME HERE -->
+
+<!-- WET LAB -->
 <details>
 <summary><h1><a href="Wet-lab">Wet Lab</a></h1></summary>
 This page is dedicated to wet lab help.
 
-# Locations
-- [C416](C416)  
-- [V432](V432)  
+<h2>Locations</h2>
+<ul>
+  <li><a href="C416">C416</a></li>
+  <li><a href="V432">V432</a></li>
+</ul>
 
-# Protocols
+<h2>Protocols</h2>
 
-# Procedures
-- [Safety Procedures](Safety-Procedures)  
-- [Waste Disposal](Waste-Disposal)  
-- [Ordering & Inventory](Ordering-Inventory)  
-- [Cleaning & Maintenance](Cleaning-Maintenance)  
-- [Data Documentation](Data-Documentation)  
+<h2>Procedures</h2>
+<ul>
+  <li><a href="Safety-Procedures">Safety Procedures</a></li>
+  <li><a href="Waste-Disposal">Waste Disposal</a></li>
+  <li><a href="Ordering-Inventory">Ordering & Inventory</a></li>
+  <li><a href="Cleaning-Maintenance">Cleaning & Maintenance</a></li>
+  <li><a href="Data-Documentation">Data Documentation</a></li>
+</ul>
 
-# Collaborators
+<h2>Collaborators</h2>
 
-# Suppliers
-- [Chemical & Reagent Suppliers](Chemical-Reagent-Suppliers)  
-- [Plasticware & Consumables](Plasticware-Consumables)  
-- [Equipment Suppliers](Equipment-Suppliers)  
-- [Service & Maintenance Providers](Service-Maintenance-Providers)  
-- [Ordering Procedure](Ordering-Procedure)  
+<h2>Suppliers</h2>
+<ul>
+  <li><a href="Chemical-Reagent-Suppliers">Chemical & Reagent Suppliers</a></li>
+  <li><a href="Plasticware-Consumables">Plasticware & Consumables</a></li>
+  <li><a href="Equipment-Suppliers">Equipment Suppliers</a></li>
+  <li><a href="Service-Maintenance-Providers">Service & Maintenance Providers</a></li>
+  <li><a href="Ordering-Procedure">Ordering Procedure</a></li>
+</ul>
 </details>
 
+<!-- DRY LAB -->
 <details>
 <summary><h1><a href="Dry-lab">Dry Lab</a></h1></summary>
 
-# Getting started
-- [Linux subsystems](Linux-subsystems)
-- [Conda](Conda)
-- [Using HPC servers](Using-HPC-servers)
+<h2>Getting started</h2>
+<ul>
+  <li><a href="Linux-subsystems">Linux subsystems</a></li>
+  <li><a href="Conda">Conda</a></li>
+  <li><a href="Using-HPC-servers">Using HPC servers</a></li>
+</ul>
 
-# Tools
-- [Visualization Tools](Visualization-Tools)
-- [Workflow Managers](Workflow-Managers)
+<h2>Tools</h2>
+<ul>
+  <li><a href="Visualization-Tools">Visualization Tools</a></li>
+  <li><a href="Workflow-Managers">Workflow Managers</a></li>
+</ul>
 
-# Literature
-- [Key Reviews & Methodology Papers](Key-Reviews-&-Methodology-Papers)
-- [Citation Managers](Citation-Managers)
-
-# Tools
-- [Visualization Tools](Visualization-Tools)
-- [Workflow Managers](Workflow-Managers)
+<h2>Literature</h2>
+<ul>
+  <li><a href="Key-Reviews-&-Methodology-Papers">Key Reviews & Methodology Papers</a></li>
+  <li><a href="Citation-Managers">Citation Managers</a></li>
+</ul>
 </details>
