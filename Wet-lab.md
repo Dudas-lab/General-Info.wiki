@@ -1,11 +1,14 @@
 This page is dedicated to wet lab help.
-
-# Equipment
-## General Equipment
-## Shared High-End Equipment
-## Safety Equipment
-## Booking & Access
-## Maintenance & Calibration
+# Locations
+## C416
+## V432
+### Storage Locations
+### Freezers/fridges
+### Chemical cabinets
+### Sample archives
+### Safety Stations (first aid kits, fire extinguishers, spill kits)
+### Restricted Areas
+### Equipment
 
 # Protocols
 
@@ -17,17 +20,6 @@ This page is dedicated to wet lab help.
 ## Data Documentation
 
 # Collaborators
-
-# Location
-## Lab Layout & Maps
-### C416
-### V432
-## Storage Locations
-## Freezers/fridges
-## Chemical cabinets
-## Sample archives
-## Safety Stations (first aid kits, fire extinguishers, spill kits)
-## Restricted Areas
 
 # Suppliers
 ## Chemical & Reagent Suppliers
