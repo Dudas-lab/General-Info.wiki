@@ -214,7 +214,7 @@ This page is dedicated to wet lab help.
 
 <!-- GENERAL TOOLS -->
 <details>
-<summary><h1>General Tools</h1></summary>
+<summary><h2>General Tools</h2></summary>
 
 <details>
 <summary><h2>🧾 Note-taking & Organization</h2></summary>
@@ -287,6 +287,5 @@ This page is dedicated to wet lab help.
 </ul>
 </details>
 
-</details>
 
 
