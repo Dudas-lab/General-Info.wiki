@@ -221,7 +221,7 @@ This page is dedicated to wet lab help.
 </details>
 
 <details>
-<summary><h2><a href="Reference-Literature-Management">📚 Reference & Literature Management</a></h2></summary>
+<summary><h2><a href="Reference-Literature-Management">📚 Reference & Literature</a></h2></summary>
 </details>
 
 <details>
