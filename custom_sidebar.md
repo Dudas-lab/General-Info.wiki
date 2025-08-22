@@ -217,7 +217,7 @@ This page is dedicated to wet lab help.
 <summary><h2>General Tools</h2></summary>
 
 <details>
-<summary><h2>🧾 Note-taking & Organization</h2></summary>
+<summary><h2>Note-taking & Organization</h2></summary>
 <ul>
   <li>Notion</li>
   <li>Joplin</li>
@@ -225,7 +225,7 @@ This page is dedicated to wet lab help.
 </details>
 
 <details>
-<summary><h2>📚 Reference & Literature Management</h2></summary>
+<summary><h2>Reference & Literature Management</h2></summary>
 <ul>
   <li>Zotero</li>
   <li>Lean Library / Sciwheel</li>
@@ -236,7 +236,7 @@ This page is dedicated to wet lab help.
 </details>
 
 <details>
-<summary><h2>🎨 Visualization & Design</h2></summary>
+<summary><h2>Visualization & Design</h2></summary>
 <ul>
   <li>BioRender</li>
   <li>BioArt Source</li>
@@ -252,7 +252,7 @@ This page is dedicated to wet lab help.
 </details>
 
 <details>
-<summary><h2>📝 Writing & Editing</h2></summary>
+<summary><h2>Writing & Editing</h2></summary>
 <ul>
   <li>Overleaf</li>
   <li>Sublime Text</li>
@@ -261,7 +261,7 @@ This page is dedicated to wet lab help.
 </details>
 
 <details>
-<summary><h2>📖 Reading & Annotation</h2></summary>
+<summary><h2>Reading & Annotation</h2></summary>
 <ul>
   <li>SumatraPDF</li>
   <li>Lean Library</li>
@@ -269,7 +269,7 @@ This page is dedicated to wet lab help.
 </details>
 
 <details>
-<summary><h2>🔍 Search & Computational Tools</h2></summary>
+<summary><h2>Search & Computational Tools</h2></summary>
 <ul>
   <li>Logan Search</li>
   <li>PebbleScout</li>
@@ -279,7 +279,7 @@ This page is dedicated to wet lab help.
 </details>
 
 <details>
-<summary><h2>🌐 Networking & Visibility</h2></summary>
+<summary><h2>Networking & Visibility</h2></summary>
 <ul>
   <li>Bluesky</li>
   <li>LinkedIn</li>
