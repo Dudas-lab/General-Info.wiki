@@ -214,4 +214,79 @@ This page is dedicated to wet lab help.
 
 <!-- GENERAL TOOLS -->
 <details>
-<summary><h2>General tools</h2></summary>
+<summary><h1>General Tools</h1></summary>
+
+<details>
+<summary><h2>🧾 Note-taking & Organization</h2></summary>
+<ul>
+  <li>Notion</li>
+  <li>Joplin</li>
+</ul>
+</details>
+
+<details>
+<summary><h2>📚 Reference & Literature Management</h2></summary>
+<ul>
+  <li>Zotero</li>
+  <li>Lean Library / Sciwheel</li>
+  <li>Google Scholar</li>
+  <li>PubPeer</li>
+  <li>Jane</li>
+</ul>
+</details>
+
+<details>
+<summary><h2>🎨 Visualization & Design</h2></summary>
+<ul>
+  <li>BioRender</li>
+  <li>BioArt Source</li>
+  <li>BioIcons</li>
+  <li>Inkscape</li>
+  <li>Adobe Illustrator</li>
+  <li>ColorPicker</li>
+  <li>ColorBrewer2</li>
+  <li>Viz Palette</li>
+  <li>Colormind.io / Bootstrap</li>
+  <li><a href="https://github.com/cxli233/FriendsDontLetFriends">FriendsDon’tLetFriendsUseBadColors</a></li>
+</ul>
+</details>
+
+<details>
+<summary><h2>📝 Writing & Editing</h2></summary>
+<ul>
+  <li>Overleaf</li>
+  <li>Sublime Text</li>
+  <li>Google Docs, Slides, Sheets</li>
+</ul>
+</details>
+
+<details>
+<summary><h2>📖 Reading & Annotation</h2></summary>
+<ul>
+  <li>SumatraPDF</li>
+  <li>Lean Library</li>
+</ul>
+</details>
+
+<details>
+<summary><h2>🔍 Search & Computational Tools</h2></summary>
+<ul>
+  <li>Logan Search</li>
+  <li>PebbleScout</li>
+  <li>HHpred</li>
+  <li>sourmash</li>
+</ul>
+</details>
+
+<details>
+<summary><h2>🌐 Networking & Visibility</h2></summary>
+<ul>
+  <li>Bluesky</li>
+  <li>LinkedIn</li>
+  <li>Personal Website</li>
+</ul>
+</details>
+
+</details>
+
+
