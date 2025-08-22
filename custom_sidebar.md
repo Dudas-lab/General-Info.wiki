@@ -211,3 +211,7 @@ This page is dedicated to wet lab help.
   <li><a href="Citation-Managers">Citation Managers</a></li>
 </ul>
 </details>
+
+<!-- GENERAL TOOLS -->
+<details>
+<summary><h2>General tools</h2></summary>
