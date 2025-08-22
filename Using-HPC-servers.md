@@ -14,6 +14,8 @@ Things to add:
     - Mac
   - VSCode
 
+#Before doing anything it is recommended to read the [MIF documentation]  
+
 ### SSH Keys  
 SSH keys are cryptographic key pairs used for secure, password-less authentication.  
 They are commonly used on **HPC servers** to log in securely, transfer files,  
@@ -36,4 +38,3 @@ PuTTYgen is a tool for creating SSH key pairs.
 - Optionally, set a **passphrase** for extra security.
 
 #### Step 2: Add the Public Key to the HPC Server
-
