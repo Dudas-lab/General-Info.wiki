@@ -286,6 +286,7 @@ This page is dedicated to wet lab help.
   <li>Personal Website</li>
 </ul>
 </details>
+</details>
 
 
 
