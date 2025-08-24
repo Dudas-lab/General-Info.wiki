@@ -3,17 +3,20 @@ Welcome to the General-Info wiki!
 # Lab members
 ## PIs/postdocs
 - [Gytis Dudas](Gytis-Dudas)
-  - Office no:
-  - Email:
-  - Class / Interest: Dry Lab 
+  - Office no: C447
+  - Email: gytis.dudas@gmc.vu.lt
+  - Class / Interest: Dry Lab. Working on RNA virus evolution, broadly defined: from genomic epidemiology to metagenomics.
+  - Expertise: phylogenetics, genomic epidemiology, data visualisation, _Orthomyxoviridae_ 
 - [Miglė Gabrielaitė](Miglė-Gabrielaitė)
-  - Office no:
+  - Office no: C447
   - Email:
   - Class / Interest:
+  - Expertise: 
 - [Milda Norkienė](Milda-Norkienė)
   - Office no:
   - Email:
   - Class / Interest:
+  - Expertise: 
 
 ## PhD students
 - Martynas Smičius (GD)
