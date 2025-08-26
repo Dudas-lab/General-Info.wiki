@@ -1,0 +1,38 @@
+# Lab values
+
+A number of lab members identified, defined and prioritised the following lab values at our retreat in Puvočiai, 2025 Aug 20-22:
+- **Growth**_, defined as improvement, expansion, and change that is non-definitive and continuous_
+- **Accountability**_, defined as responsibility, honesty and self-leadership_
+- **Respect**_, defined as not overstepping boundaries, being mindful of each other and action-oriented_
+- **Trust**_, defined as truthfulness, positive prior towards each other and relying on others_
+- **Ethics**_, defined as scientific integrity and morality_
+- **Community**_, defined as San Diego (the taco place in Sapiegos park), people you can rely on, shared goals and values_
+
+***
+
+# Lab rules
+
+## Roles and expectations
+We have an expectation of (or efforts to strive towards) professional growth during lab members' stay with us proportional to their academic level. The broadly defined expectations are:
+- PIs provide guidance, feedback, advice & help to students
+- Postdocs have full autonomy - they can do their own research and sometimes discuss their results with PIs
+- PhD students are mostly autonomous - they do their project with some initial guidance and discuss findings with PIs along the way
+- MSc students are semi-autonomous - they are able to do their project with a list of papers and tools and have regular meetings with PIs to discuss progress/next steps
+- BSc students are not expected to be autonomous, they go through the project step-by-step together with the PI
+- Everyone takes responsibility for their work & education and is sensitive with everyone’s time (including their own!)
+
+## Final theses
+PIs *must* see the final version of students' theses 1-2 weeks before submission and intermediate versions of the thesis should be shared throughout the project. Students who submit theses that were not checked by the PI beforehand will not be allowed to defend. Theses sent to the PIs later than the 1-2 week deadline without good reason are not guaranteed to get feedback on time. PIs will review theses in full.
+
+## Use of generative artificial intelligence (AI)
+### Fair use
+AI use is not forbidden in the lab but we place restrictions on types of use:
+- Improving text that you wrote, e.g. making it more coherent, concise and/or clear is fine;
+- Creating titles for written work or equivalent; 
+- Using AI to write code ("vibe-coding") is allowed as long as you know what you're doing, e.g. understanding what your goal is, how the programs are working, what the results should look like, etc.;
+- All AI outputs must be checked by the user;  
+
+### Unfair use
+- Graded assignments;
+- Creating text from scratch (as opposed to improving it);
+- Uploading confidential information (e.g. manuscript that you're reviewing);
