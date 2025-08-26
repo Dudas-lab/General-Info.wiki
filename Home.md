@@ -9,9 +9,9 @@ Welcome to the General-Info wiki!
   - Expertise: phylogenetics, genomic epidemiology, data visualisation, _Orthomyxoviridae_ 
 - [Miglė Gabrielaitė](Miglė-Gabrielaitė)
   - Office no: C447
-  - Email:
-  - Class / Interest:
-  - Expertise: 
+  - Email: migle.gabrielaite@gmc.vu.lt
+  - Class / Interest: Dry Lab. Working on microbial genomics, mostly opportunistic bacteria. Main interests: how opportunistic bacteria adapt to human environment and evolve during chronic infections. 
+  - Expertise: Snakemake, genomics, (multi-)omics
 - [Milda Norkienė](Milda-Norkienė)
   - Office no:
   - Email:
