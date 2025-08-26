@@ -69,38 +69,7 @@ This page is dedicated to wet lab help.
 </details>
 
 <!-- GENERAL TOOLS -->
-<details>
 <summary><h2><a href="General-Tools">General Tools</a></h2></summary>
-
-<details>
-<summary><h2><a href="Note-taking-Organization">🧾 Note-taking & Organization</a></h2></summary>
-</details>
-
-<details>
-<summary><h2><a href="Reference-Literature-Management">📚 Reference & Literature</a></h2></summary>
-</details>
-
-<details>
-<summary><h2><a href="Visualization-Design">🎨 Visualization & Design</a></h2></summary>
-</details>
-
-<details>
-<summary><h2><a href="Writing-Editing">📝 Writing & Editing</a></h2></summary>
-</details>
-
-<details>
-<summary><h2><a href="Reading-Annotation">📖 Reading & Annotation</a></h2></summary>
-</details>
-
-<details>
-<summary><h2><a href="Search-Computational-Tools">🔍 Search & Computational Tools</a></h2></summary>
-</details>
-
-<details>
-<summary><h2><a href="Networking-Visibility">🌐 Networking & Visibility</a></h2></summary>
-</details>
-
-</details>
 
 
 
