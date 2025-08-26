@@ -7,61 +7,76 @@ Welcome to the General-Info wiki!
   - Email: gytis.dudas@gmc.vu.lt
   - Class / Interest: Dry Lab. Working on RNA virus evolution, broadly defined: from genomic epidemiology to metagenomics.
   - Expertise: phylogenetics, genomic epidemiology, data visualisation, _Orthomyxoviridae_ 
+  - Handles: [Github](https://github.com/evogytis), [Bluesky](https://bsky.app/profile/evogytis.bsky.social), [personal website](https://evogytis.github.io/), [LinkedIn](https://www.linkedin.com/in/gytis-dudas-296170224/)
 - [Miglė Gabrielaitė](Miglė-Gabrielaitė)
   - Office no: C447
   - Email: migle.gabrielaite@gmc.vu.lt
   - Class / Interest: Dry Lab. Working on microbial genomics, mostly opportunistic bacteria. Main interests: how opportunistic bacteria adapt to human environment and evolve during chronic infections. 
+  - Handles: [Github](https://github.com/MigleSur)
   - Expertise: Snakemake, genomics, (multi-)omics
 - [Milda Norkienė](Milda-Norkienė)
   - Office no:
   - Email:
   - Class / Interest:
   - Expertise: 
+  - Handles: 
 
 ## PhD students
 - Martynas Smičius (GD)
   - Office no:
   - Email:
   - Class / Interest:
+  - Handles: [Github](https://github.com/MutagenSnake)
 - Emre Mert Asar (GD)
   - Office no:
   - Email:
   - Class / Interest:
+  - Handles: [Github](https://github.com/mertender1)
 - Monika Repšytė (MN)
   - Office no:
   - Email:
   - Class / Interest:
+  - Handles: 
 
 ## MSc students
 - Indrė Blagnytė (GD)
   - Email:
   - Class / Interest:
+  - Handles: 
 - Aistė Židonytė (GD)
   - Email:
   - Class / Interest:
+  - Handles: 
 - Miglė Kazlauskaitė (GD)
   - Email:
   - Class / Interest:
+  - Handles: 
 
 ## BSc students
 - Andrius Zimnickas (GD)
   - Email:
   - Class / Interest:
+  - Handles: [Github](https://github.com/AndriusZimnickas)
 - Eglė Mašauskaitė (GD)
   - Email:
   - Class / Interest:
+  - Handles: [Github]()
 - Aušrinė Žvriblytė (GD)
   - Email:
   - Class / Interest:
+  - Handles: [Github]()
 - Matas Mikulskis (MN/MR)
   - Email:
   - Class / Interest:
+  - Handles: [Github](https://github.com/matasmikulskis-stack)
 - Lukas Beržinis (MG)
   - Email:
   - Class / Interest:
+  - Handles: [Github]()
 - Idas Jasaitis (MG)
   - Email:
   - Class / Interest:
+  - Handles: [Github](https://github.com/ChlorIdas)
 
 ## Alumni
 ### MSc students
