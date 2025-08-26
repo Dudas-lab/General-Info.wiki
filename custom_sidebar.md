@@ -4,9 +4,9 @@
 <details>
 <summary><h2>Home</h2></summary>
 
-<h3><a href="https://github.com/Dudas-lab/General-Info/wiki">Lab members</href></h1>
-
-<h3><a href="https://github.com/Dudas-lab/General-Info/wiki/Lab-values-&-rules">Lab values & rules</href></h1>
+<h3><a href="https://github.com/Dudas-lab/General-Info/wiki">Lab members</href></h3>
+<h3><a href="https://github.com/Dudas-lab/General-Info/wiki/Lab-values-&-rules">Lab values & rules</href></h3>
+<h3><a href="https://github.com/Dudas-lab/General-Info/wiki/Lab-collaborators">Lab collaborators</href></h3>
 
 </details> <!-- CLOSE HOME HERE -->
 
