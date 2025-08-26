@@ -81,6 +81,15 @@ Welcome to the General-Info wiki!
 
 ***
 
+# Lab values
+
+A number of lab members identified, defined and prioritised the following lab values at our retreat in Puvočiai, 2025 Aug 20-22:
+- **Growth**_, defined as improvement, expansion, and change that is non-definitive and continuous_
+- **Accountability**_, defined as responsibility, honesty and self-leadership_
+- **Respect**_, defined as not overstepping boundaries, being mindful of each other and action-oriented_
+- **Trust**_, defined as truthfulness, positive prior towards each other and relying on others_
+- **Ethics**_, defined as scientific integrity and morality_
+- **Community**_, defined as San Diego (the taco place in Sapiegos park), people you can rely on, shared goals and values_
 
 # Lab rules
 
