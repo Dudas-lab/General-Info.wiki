@@ -40,7 +40,7 @@
 - Indrė Blagnytė (GD)
   - Email:
   - Class / Interest:
-  - Handles: 
+  - Handles: [Github](https://github.com/indrebl)
 - Aistė Židonytė (GD)
   - Email:
   - Class / Interest:
