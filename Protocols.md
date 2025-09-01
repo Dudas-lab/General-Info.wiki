@@ -21,7 +21,7 @@ Kitą dieną ryte bus užaugę transformantai – antibiotikui atsparios bakteri
 2. Su steriliu mediniu krapštuku laminarinėje spintoje paimama atskira, su kitomis nepersidengianti bakterijų kolonija ir krapštukas itin švelniai pateliuskuojamas LB terpėje mėgintuvėlyje ir atbraukomas numeriais sužymėtoje lėkštelėje su agarizuota LB terpe.
 3. Kartojama, kol užsėti visi norimi miniprepai.
 4. Lėkštelė padedama į +37 °C inkubatorių, o miniprepai padedami į +37 °C purtyklę per naktį (~16–18 val.).
-## Plazmidinė DNR gryninimas:
+## Plazmidinės DNR gryninimas:
 1. Miniprepai ištraukiami iš purtyklės ir iškart nusukami 3000 rpm 10 min. Terpė (supernatantas) nusiurbiama (Jei buvo transformuota virusinė plazmidė, terpė nusiurbiama laminarinėje spintoje naudojant 5 ml pipetmaną, jei plazmidė nevirusinė nusiurbiama su ?siurbikliu? esančiu šalia traukos spintos)
 2. Likusios bakterijų nuosėdos yra arba keliom valandom padedamos į šaldytuvą arba iškart pradedamas DNR gryninimas.
 3. Tolesnį plazmidinės DNR gryninimo protokolą galima rasti kartu su rinkiniu *Čia parašyti jei yra dar kitokių vietų, kur parašytas protokolas ir nurodyti kur galima rasti DNR gryninimo rinkinį*
