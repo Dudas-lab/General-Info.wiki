@@ -35,4 +35,28 @@ Kitą dieną ryte bus užaugę transformantai – antibiotikui atsparios bakteri
 4. Elektroforezės trukmės laikas labai nepastovus, tad reikia periodiškai patikrinti, įprastai trunka tarp 10 ir 30 min.      
 # Lab maintenance protocols
 # Cell maintenance protocols
-##
+## Culex tarsalis (CxTr-R2) uodų embrioninės ląst.:
+### Užsėjimas:
+1) Augimo terpė pašildoma iki 27 °C H~2~O vonelėj.
+2) Ląst. mėgintuvėlis ištraukiamas iš diuaro su skystu azotu ir lėtai atšildomas.
+3) Laminarinėje spintoje ląst. resuspenduojamos 4 ml augimo terpės ir perkeliamos į 25 cm2 indą (be filtrinio kamšt.)
+### Auginimas:
+Auginamos 27 °C inkubatoriuje
+### Persėjimas:
+1) Jei užima 80-90% pav. ploto ląst. yra atkabinamos pipetuojant.
+2) 1/10 ląst. persėtos į indą  su 27 °C temp. auginimo terpe.
+## Mus musculus (MEF) pelių embrioninės ląst.:
+### Užsėjimas:
+1) DMEM+ terpė pašildoma iki kambario temperatūros arba tos, kurioje auga ląst.
+2) Ląst. mėgintuvėlis ištraukiamas iš diuaro su skystu azotu ir lėtai atšildomas.
+3) Priklausomai nuo reikiamo ląst. kiekio, ląst. užsėjamos kultūrinėse lėkštelėse.
+### Auginimas: 
+Auginamos 37 °C inkubatoriuje
+### Persėjimas:
+1) Ląst. pasiekus tam tikrą konfluenciją, ląst. terpė nusiurbiama ir uždedama PBS tiek, kiek terpės (6-well 1 ml) (Daryti greitai).
+2) Dedama 200 μl tripsino.
+3) Inkubuojama 2 min. 
+4) Ląst. kartu su tripsinu nuplaunamos su terpe ir susiurbiamos į falkoną.
+5) Centrifuguojama 2 min. 200 g.
+6) Atsargiai nusiurbiamas supernatantas.
+7) Ląst. resuspenduojamos terpėje 1 ml (Jei ląst. daug, tai įpilami 2-3 ml, po to, kai įpilamas 1)     
