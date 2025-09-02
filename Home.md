@@ -52,27 +52,27 @@
 
 ## BSc students
 - Andrius Zimnickas (GD)
-  - Email:
+  - Email: andrius.zimnickas@gmc.stud.vu.lt
   - Class / Interest:
   - Handles: [Github](https://github.com/AndriusZimnickas)
 - Eglė Mašauskaitė (GD)
-  - Email:
+  - Email: egle.masauskaite@gmc.stud.vu.lt
   - Class / Interest:
   - Handles: [Github]()
 - Aušrinė Žvriblytė (GD)
-  - Email:
+  - Email: ausrine.zvirblyte@gmc.stud.vu.lt
   - Class / Interest:
   - Handles: [Github]()
 - Matas Mikulskis (MN/MR)
-  - Email:
+  - Email: matas.mikulskis@gmc.stud.vu.lt
   - Class / Interest:
   - Handles: [Github](https://github.com/matasmikulskis-stack)
 - Lukas Beržinis (MG)
-  - Email:
+  - Email: lukas.berzinis@gmc.stud.vu.lt
   - Class / Interest:
   - Handles: [Github]()
 - Idas Jasaitis (MG)
-  - Email:
+  - Email: idas.jasaitis@gmc.stud.vu.lt
   - Class / Interest:
   - Handles: [Github](https://github.com/ChlorIdas)
 
