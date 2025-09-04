@@ -32,7 +32,15 @@ Kitą dieną ryte bus užaugę transformantai – antibiotikui atsparios bakteri
 1. Užnešimo dažą ir DNR liniuotę galima rasti toje pačioje dėžutėje kaip ir restrikcinės analizės buferius.
 2. 20% agarozė su EtBr atšildoma mikrobangėj, ją galima pilti į formą su šukomis tik šiai pasiekus 50 °C (tai nustatoma pridėjus vidinę riešo dalį prie indelio, 50 °C yra max karštis kuris leidžia laikyti ranką prie indo nejaučiant deginimo). (*Įspėjimas* su geliais turinčiais EtBr galima dirbti tik dėvint pirštines ir tik ant stalo, kur stovi elektroforezės prietaisai, nes jis užterštas EtBr)
 3. Maišant mėginius su užnešimo dažu turėti omeny, kad jis yra 6X, tad jo reikia įpilti atitinkamai.
-4. Elektroforezės trukmės laikas labai nepastovus, tad reikia periodiškai patikrinti, įprastai trunka tarp 10 ir 30 min.      
+4. Elektroforezės trukmės laikas labai nepastovus, tad reikia periodiškai patikrinti, įprastai trunka tarp 10 ir 30 min.
+## Ląst. skaičiavimas su CEDEX:
+1) Mėginio turi būti 300 ul, o CEDEX prietaisą galima rasti V450, kaip ir jo naudojimosi instrukcijas šalia kompiuterio virš mikroskopo.
+Kai persėjamos Culex ląst.:
+1) Ląst. atkabinamos pipetuojant ir supilamos į falkoną.
+2) Centrifuguojama 5 min. 200 g
+3) Nusiurbiama terpė su negyvom ląst. (supernatantas)
+4) Ląst. resuspenduojamos 1 ml terpės.
+5) 300 ul ląst. skaičiuoti su CEDEX.
 # Lab maintenance protocols
 # Cell maintenance protocols
 ## Culex tarsalis (CxTr-R2) uodų embrioninės ląst.:
@@ -59,4 +67,5 @@ Auginamos 37 °C inkubatoriuje
 4) Ląst. kartu su tripsinu nuplaunamos su terpe ir susiurbiamos į falkoną.
 5) Centrifuguojama 2 min. 200 g.
 6) Atsargiai nusiurbiamas supernatantas.
-7) Ląst. resuspenduojamos terpėje 1 ml (Jei ląst. daug, tai įpilami 2-3 ml, po to, kai įpilamas 1)     
+7) Ląst. resuspenduojamos terpėje 1 ml (Jei ląst. daug, tai įpilami 2-3 ml, po to, kai įpilamas 1 ml)
+8) Tada jei reikia 300 μl nupilama skaičiavimui su CEDEX, jei ne ląst. splitinamos paimant reikiamą tūrį ir jį išleidžiant į šulinėlį ar flaską su terpe.      
