@@ -70,7 +70,7 @@
 - Lukas Beržinis (MG)
   - Email: lukas.berzinis@gmc.stud.vu.lt
   - Class / Interest:
-  - Handles: [Github]()
+  - Handles: [Github](https://github.com/TheBrch)
 - Idas Jasaitis (MG)
   - Email: idas.jasaitis@gmc.stud.vu.lt
   - Class / Interest:
