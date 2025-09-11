@@ -1,7 +1,7 @@
 This page is dedicated to working with HPC servers
 ## How to ask for access on VU HPC (MIF)
 
-Fill in the form (and pray for the best, 500--1000 CPUh are free for VU members): https://forms.office.com/Pages/ResponsePage.aspx?id=ghrFgo1UykO8-b9LfrHQEidLsh79nRJAvOP_wV9sgmdURTNUUVhJTzFGOVFWR0Y1STZBMUFNRE4yRy4u
+Fill in the [form](https://forms.office.com/Pages/ResponsePage.aspx?id=ghrFgo1UykO8-b9LfrHQEidLsh79nRJAvOP_wV9sgmdURTNUUVhJTzFGOVFWR0Y1STZBMUFNRE4yRy4u) and pray for the best (500--1000 CPUh are free for VU members). 
 
 
 
