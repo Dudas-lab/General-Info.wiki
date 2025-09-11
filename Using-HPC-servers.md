@@ -1,4 +1,12 @@
 This page is dedicated to working with HPC servers
+## How to ask for access on VU HPC (MIF)
+
+Fill in the form (and pray for the best, 500--1000 CPUh are free for VU members): https://forms.office.com/Pages/ResponsePage.aspx?id=ghrFgo1UykO8-b9LfrHQEidLsh79nRJAvOP_wV9sgmdURTNUUVhJTzFGOVFWR0Y1STZBMUFNRE4yRy4u
+
+
+
+
+
 ### Setting up SSH keys
 ### Basics of working on a server
 
@@ -14,7 +22,7 @@ Things to add:
     - Mac
   - VSCode
 
-#Before doing anything it is recommended to read the [MIF documentation]  
+#Before doing anything it is recommended to read the [MIF documentation](https://mif.vu.lt/itwiki/hpc)
 
 ### SSH Keys  
 SSH keys are cryptographic key pairs used for secure, password-less authentication.  
