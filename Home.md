@@ -21,9 +21,9 @@
 
 ## PhD students
 - Martynas Smičius (GD)
-  - Office no: C469
-  - Email: martynas.smicius@bti.stud.vu.lt
-  - Class / Interest: Dry Lab, Phylogenetics and evoliution of RNA viruses.
+  - Office no:
+  - Email:
+  - Class / Interest:
   - Handles: [Github](https://github.com/MutagenSnake)
 - Emre Mert Asar (GD)
   - Office no:
@@ -69,8 +69,8 @@
   - Handles: [Github](https://github.com/matasmikulskis-stack)
 - Lukas Beržinis (MG)
   - Email: lukas.berzinis@gmc.stud.vu.lt
-  - Class / Interest:
-  - Handles: [Github](https://github.com/TheBrch)
+  - Class / Interest: 4th year - Genetics, Bioinformatics (minor studies)
+  - Handles: [Github](https://github.com/TheBrch), [LinkedIn](https://www.linkedin.com/in/lukas-ber%C5%BEinis)
 - Idas Jasaitis (MG)
   - Email: idas.jasaitis@gmc.stud.vu.lt
   - Class / Interest:
