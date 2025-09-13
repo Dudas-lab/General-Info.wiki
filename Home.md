@@ -42,9 +42,9 @@
   - Class / Interest:
   - Handles: [Github](https://github.com/indrebl)
 - Aistė Židonytė (GD)
-  - Email:
-  - Class / Interest:
-  - Handles: 
+  - Email: aiste.zidonyte@gmc.vu.lt
+  - Class / Interest: Dry lab. Genetics MSc, 2nd year
+  - Handles: [Github](https://github.com/aistezid), [LinkedIn](https://www.linkedin.com/in/aiste-zidonyte/)
 - Miglė Kazlauskaitė (GD)
   - Email:
   - Class / Interest:
