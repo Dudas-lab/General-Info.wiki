@@ -10,8 +10,8 @@
   - Office no: C447
   - Email: migle.gabrielaite@gmc.vu.lt
   - Class / Interest: Dry Lab. Working on microbial genomics, mostly opportunistic bacteria. Main interests: how opportunistic bacteria adapt to human environment and evolve during chronic infections. 
-  - Handles: [Github](https://github.com/MigleSur)
-  - Expertise: Snakemake, genomics, (multi-)omics
+  - Expertise: Snakemake, genomics, (multi-)omics, microbial genomics
+  - Handles: [Github](https://github.com/MigleSur), [Bluesky](https://bsky.app/profile/mgabrielaite.bsky.social) , [LinkedIn](https://www.linkedin.com/in/migle-gabrielaite/) 
 - [Milda Norkienė](Milda-Norkienė)
   - Office no:
   - Email:
