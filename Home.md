@@ -73,7 +73,7 @@
   - Handles: [Github](https://github.com/TheBrch), [LinkedIn](https://www.linkedin.com/in/lukas-ber%C5%BEinis)
 - Idas Jasaitis (MG)
   - Email: idas.jasaitis@gmc.stud.vu.lt
-  - Class / Interest:
+  - Class / Interest: Drylab. 4th year - Microbiology. Working on <i> Achromobacter spp. </i> antibiotic resistance GWAS. 
   - Handles: [Github](https://github.com/ChlorIdas)
 - Viktorija Ramonaitė (MG)
   - Email: viktorija.ramonaite@mif.stud.vu.lt
