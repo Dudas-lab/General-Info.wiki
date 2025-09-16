@@ -1,4 +1,3 @@
-This page is dedicated to working with HPC servers
 ## How to ask for access on VU HPC (MIF)
 
 Fill in the [form](https://forms.office.com/Pages/ResponsePage.aspx?id=ghrFgo1UykO8-b9LfrHQEidLsh79nRJAvOP_wV9sgmdURTNUUVhJTzFGOVFWR0Y1STZBMUFNRE4yRy4u) and pray for the best (500--1000 CPUh are free for VU members). 
@@ -44,5 +43,23 @@ PuTTYgen is a tool for creating SSH key pairs.
   - **Public key**: copy this to add to the server later.
   - **Private key**: save this securely on your computer (you’ll use it to connect).  
 - Optionally, set a **passphrase** for extra security.
+<img width="795" height="567" alt="lab wiki" src="https://github.com/user-attachments/assets/375c4557-be26-4bf9-a6ab-df4e5d0f06d5" />
 
-#### Step 2: Add the Public Key to the HPC Server
+
+#### Step 2: Add the Public Key to the Server
+## MIF HPC SERVER
+To add a key to your HPC profile you have to go to their [Waldur website](https://hpc.mif.vu.lt/login/) (Note: you have to sign in via **eduGAIN** or **LITNET FEDI**
+After signing in go to SSH Keys and paste the public key.
+<img width="1919" height="963" alt="hpc" src="https://github.com/user-attachments/assets/ef4e7991-4ed1-4bc6-9f8a-6e240a86245c" />
+
+## Github
+The procedure for adding SSH keys to github is the same as on the HPC website
+- Go to settings
+- Go to SSH keys
+- Paste public key
+<img width="1917" height="967" alt="github_key" src="https://github.com/user-attachments/assets/8dddb1be-3dce-4592-bb7f-cd60ef38d1f5" />
+
+### Step 3: Accessing Servers and key usage.
+## Using Putty 
+
+
