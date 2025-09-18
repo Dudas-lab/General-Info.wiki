@@ -77,7 +77,7 @@
   - Handles: [Github](https://github.com/ChlorIdas)
 - Viktorija Ramonaitė (MG)
   - Email: viktorija.ramonaite@mif.stud.vu.lt
-  - Class / Interest: Bioinformatics BSc, 3rd year
+  - Class / Interest: Dry lab. Bioinformatics BSc, 3rd year
   - Handles: [Github](https://github.com/LunaMoonax), [LinkedIn](www.linkedin.com/in/viktorija-ramonaitė-aaa343219)
 
 ## Alumni
