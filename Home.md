@@ -17,7 +17,7 @@
   - Email: milda.norkiene@bti.vu.lt
   - Class / Interest: Wet lab. _Orthomyxoviridae_ and _Polyomaviridae_
   - Expertise: Heterologous expression of viral proteins across yeast, bacterial, and mammalian cell systems, production of pseudo-lentiviruses and their application in target cell transduction
-  - Handles: [Github] (https://github.com/mnorkiene-ctrl), [LinkedIn] (www.linkedin.com/in/milda-norkienė-b8396882), [ResearchGate] (https://www.researchgate.net/profile/Milda-Norkiene/research)
+  - Handles: [Github](https://github.com/mnorkiene-ctrl), [LinkedIn](www.linkedin.com/in/milda-norkienė-b8396882), [ResearchGate](https://www.researchgate.net/profile/Milda-Norkiene/research)
 
 ## PhD students
 - Martynas Smičius (GD)
