@@ -26,10 +26,10 @@
   - Class / Interest:
   - Handles: [Github](https://github.com/MutagenSnake)
 - Emre Mert Asar (GD)
-  - Office no:
-  - Email:
-  - Class / Interest:
-  - Handles: [Github](https://github.com/mertender1)
+  - Office no: C471 
+  - Email: emre.asar@bti.stud.vu.lt
+  - Class / Interest: Dry Lab. _Chuviridae_ , Orthomyxo - segment evolution
+  - Handles: [Github](https://github.com/mertender1), [LinkedIn](https://www.linkedin.com/in/emre-mert-asar-2715b7152/)
 - Monika Repšytė (MN)
   - Office no: C451
   - Email: monika.repsyte@gmc.vu.lt
