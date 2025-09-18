@@ -62,7 +62,7 @@
 - Aušrinė Žvriblytė (GD)
   - Email: ausrine.zvirblyte@gmc.stud.vu.lt
   - Class / Interest: Dry lab. 3rd year - Molecular biology
-  - Handles: [Github](https://github.com/azvirb)
+  - Handles: [Github](https://github.com/azvirb), [LinkedIn](www.linkedin.com/in/aušrinė-žvirblytė-42355029b)
 - Matas Mikulskis (MN/MR)
   - Email: matas.mikulskis@gmc.stud.vu.lt
   - Class / Interest: 
