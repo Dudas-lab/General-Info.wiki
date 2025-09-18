@@ -38,8 +38,8 @@
 
 ## MSc students
 - Indrė Blagnytė (GD)
-  - Email:
-  - Class / Interest:
+  - Email: indre.blagnyte@mif.stud.vu.lt
+  - Class / Interest: Dry lab. Data Science MSc, 2nd year
   - Handles: [Github](https://github.com/indrebl)
 - Aistė Židonytė (GD)
   - Email: aiste.zidonyte@gmc.vu.lt
