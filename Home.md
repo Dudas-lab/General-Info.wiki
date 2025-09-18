@@ -31,10 +31,10 @@
   - Class / Interest:
   - Handles: [Github](https://github.com/mertender1)
 - Monika Repšytė (MN)
-  - Office no:
-  - Email:
-  - Class / Interest:
-  - Handles: 
+  - Office no: C451
+  - Email: monika.repsyte@gmc.vu.lt
+  - Class / Interest: Wet lab. _Orthomyxoviridae_ and _Polyomaviridae_.
+  - Handles: [Github](https://github.com/MoniRep), [ResearchGate](https://www.researchgate.net/profile/Monika-Repsyte-3?ev=hdr_xprf)
 
 ## MSc students
 - Indrė Blagnytė (GD)
