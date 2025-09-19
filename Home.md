@@ -82,7 +82,7 @@
 
 ## Alumni
 ### MSc students
-- Brygida Serebriakova (GD, 2022-2024, SySBio)
+- Brygida Serebriakova (GD, 2022-2024, SysBio)
 - Linas Gasparavičius (GD, 2023-2025, SysBio)
 - Monika Repšytė (MN, 2023-2024, MolBio)
 
