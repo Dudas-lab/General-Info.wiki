@@ -53,8 +53,8 @@
 ## BSc students
 - Andrius Zimnickas (GD)
   - Email: andrius.zimnickas@gmc.stud.vu.lt
-  - Class / Interest:
-  - Handles: [Github](https://github.com/AndriusZimnickas)
+  - Class / Interest: dry lab, data science. 4th year - Microbiology
+  - Handles: [Github](https://github.com/AndriusZimnickas), [LinkedIn](https://www.linkedin.com/in/andrius-zimnickas-b70108270/)
 - Eglė Mašauskaitė (GD)
   - Email: egle.masauskaite@gmc.stud.vu.lt
   - Class / Interest:
