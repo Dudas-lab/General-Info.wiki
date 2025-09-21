@@ -21,9 +21,9 @@
 
 ## PhD students
 - Martynas Smičius (GD)
-  - Office no:
-  - Email:
-  - Class / Interest:
+  - Office no: C469
+  - Email: martynas.smicius@bti.stud.vu.lt
+  - Class / Interest: Dry Lab, SARS-CoV-2, Logan, Segment Hunting.
   - Handles: [Github](https://github.com/MutagenSnake)
 - Emre Mert Asar (GD)
   - Office no: C471 
