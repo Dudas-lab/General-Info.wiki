@@ -69,7 +69,7 @@
   - Handles: [Github](https://github.com/matasmikulskis-stack)
 - Lukas Beržinis (MG)
   - Email: lukas.berzinis@gmc.stud.vu.lt
-  - Class / Interest: 4th year - Genetics, Bioinformatics (minor studies)
+  - Class / Interest: Dry lab. 4th year - Genetics, Bioinformatics (minor studies)
   - Handles: [Github](https://github.com/TheBrch), [LinkedIn](https://www.linkedin.com/in/lukas-ber%C5%BEinis)
 - Idas Jasaitis (MG)
   - Email: idas.jasaitis@gmc.stud.vu.lt
@@ -78,7 +78,7 @@
 - Viktorija Ramonaitė (MG)
   - Email: viktorija.ramonaite@mif.stud.vu.lt
   - Class / Interest: Dry lab. Bioinformatics BSc, 3rd year
-  - Handles: [Github](https://github.com/LunaMoonax), [LinkedIn](www.linkedin.com/in/viktorija-ramonaitė-aaa343219)
+  - Handles: [Github](https://github.com/LunaMoonax), [LinkedIn](https://www.linkedin.com/in/viktorija-ramonaitė-aaa343219)
 
 ## Alumni
 ### MSc students
