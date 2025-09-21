@@ -65,7 +65,7 @@
   - Handles: [Github](https://github.com/azvirb), [LinkedIn](www.linkedin.com/in/aušrinė-žvirblytė-42355029b)
 - Matas Mikulskis (MN/MR)
   - Email: matas.mikulskis@gmc.stud.vu.lt
-  - Class / Interest: 
+  - Class / Interest: Wet lab. 3rd year - Molecular biology
   - Handles: [Github](https://github.com/matasmikulskis-stack)
 - Lukas Beržinis (MG)
   - Email: lukas.berzinis@gmc.stud.vu.lt
