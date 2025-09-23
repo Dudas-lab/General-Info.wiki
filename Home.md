@@ -26,7 +26,7 @@
   - Class / Interest: Dry Lab, SARS-CoV-2, Logan, Segment Hunting.
   - Handles: [Github](https://github.com/MutagenSnake)
 - Emre Mert Asar (GD)
-  - Office no: C471 
+  - Office no: C469 
   - Email: emre.asar@bti.stud.vu.lt
   - Class / Interest: Dry Lab. _Chuviridae_ , Orthomyxo - segment evolution
   - Handles: [Github](https://github.com/mertender1), [LinkedIn](https://www.linkedin.com/in/emre-mert-asar-2715b7152/)
