@@ -47,7 +47,7 @@
   - Handles: [Github](https://github.com/aistezid), [LinkedIn](https://www.linkedin.com/in/aiste-zidonyte/)
 - Miglė Kazlauskaitė (GD)
   - Email: migle.kazlauskaite@vu.gmc.lt, migle.kazlauskaite@mf.stud.vu.lt
-  - Class / Interest: wet lab, dry lab. Systems biology MSc, 2nd year. Recovery of 5' and 3' UTR sequences of Wuhan Mosquito Virus 6.
+  - Class / Interest: wet lab, dry lab. Systems biology MSc, 2nd year. Recovery of 5' and 3' UTR sequences of Wuhan Mosquito Virus 6
   - Handles: [Github](https://github.com/miglejulijakazlauskaite)
 
 ## BSc students
