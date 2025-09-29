@@ -58,7 +58,7 @@
 - Eglė Mašauskaitė (GD)
   - Email: egle.masauskaite@gmc.stud.vu.lt
   - Class / Interest: Dry lab, 4th year - Genetics
-  - Handles: [Github](https://github.com/Egleemas)
+  - Handles: [Github](https://github.com/Egleemas), [LinkedIn] (https://www.linkedin.com/in/egl%C4%97-ma%C5%A1auskait%C4%97-90058b353?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
 - Aušrinė Žvirblytė (GD)
   - Email: ausrine.zvirblyte@gmc.stud.vu.lt
   - Class / Interest: Dry lab. 3rd year - Molecular biology
