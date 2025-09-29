@@ -57,8 +57,8 @@
   - Handles: [Github](https://github.com/AndriusZimnickas), [LinkedIn](https://www.linkedin.com/in/andrius-zimnickas-b70108270/)
 - Eglė Mašauskaitė (GD)
   - Email: egle.masauskaite@gmc.stud.vu.lt
-  - Class / Interest:
-  - Handles: [Github]()
+  - Class / Interest: Dry lab, 4th year - Genetics
+  - Handles: [Github](https://github.com/Egleemas)
 - Aušrinė Žvirblytė (GD)
   - Email: ausrine.zvirblyte@gmc.stud.vu.lt
   - Class / Interest: Dry lab. 3rd year - Molecular biology
