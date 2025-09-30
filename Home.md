@@ -35,6 +35,8 @@
   - Email: monika.repsyte@gmc.vu.lt
   - Class / Interest: Wet lab. _Orthomyxoviridae_ and _Polyomaviridae_.
   - Handles: [Github](https://github.com/MoniRep), [ResearchGate](https://www.researchgate.net/profile/Monika-Repsyte-3?ev=hdr_xprf)
+- Safina A. Razzak (MG)
+- Bushran Iqbal (GD)
 
 ## MSc students
 - Indrė Blagnytė (GD)
@@ -83,6 +85,7 @@
   - Email: viktorija.ramonaite@mif.stud.vu.lt
   - Class / Interest: Dry lab. Bioinformatics BSc, 3rd year
   - Handles: [Github](https://github.com/LunaMoonax), [LinkedIn](https://www.linkedin.com/in/viktorija-ramonaitė-aaa343219)
+- Lukas Pranskūnas (MG)
 
 ## Alumni
 ### MSc students
