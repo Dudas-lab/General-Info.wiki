@@ -86,6 +86,9 @@
   - Class / Interest: Dry lab. Bioinformatics BSc, 3rd year
   - Handles: [Github](https://github.com/LunaMoonax), [LinkedIn](https://www.linkedin.com/in/viktorija-ramonaitė-aaa343219)
 - Lukas Pranskūnas (MG)
+  - Email: lukas.pranskunas@gmc.stud.vu.lt
+  - Class / Interest: Dry lab. 2nd year - Molecular biology BSc, Bioinformatics (Minor studies)
+  - Handles: [Github](https://github.com/Luck9ance)
 
 ## Alumni
 ### MSc students
