@@ -35,10 +35,9 @@
   - Email: monika.repsyte@gmc.vu.lt
   - Class / Interest: Wet lab. _Orthomyxoviridae_ and _Polyomaviridae_.
   - Handles: [Github](https://github.com/MoniRep), [ResearchGate](https://www.researchgate.net/profile/Monika-Repsyte-3?ev=hdr_xprf)
-- Safina A. Razzak (MG)
+- Safina Abdul Razzak-SAR (MG)
   - Email: safina.arazzak@gmail.com
-  - Class / Interest: Dry lab. PhD, First Year / cgMLST of Achromobacter sp.; Evolution of opportunistic bacteria, mainly, how opportunistic bacteria     
-    adapt to the host environment (homosapien) and evolve during chronic infections (TB/CF). 
+  - Class / Interest: Dry lab. PhD, First Year / cgMLST of Achromobacter sp.; Evolution of opportunistic bacteria, mainly, how opportunistic bacteria adapt to the host environment (homosapien) and evolve during chronic infections (TB/CF). 
   - Handles: [Github](https://github.com/safinaARK), [LinkedIn](https://www.linkedin.com/in/safina-abdul-razzak/)
 - Bushran Iqbal (GD)
 
