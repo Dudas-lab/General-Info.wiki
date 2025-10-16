@@ -43,27 +43,14 @@
 - **LinkedIn** – Professional networking, useful for career development.  
 - **Personal Website** – Good for sharing CV, publications, and projects; increases visibility.  
 
-# Bioinformatic Tools
+## Bioinformatics
+- **Jupyter Notebook - Interactive, web-based tool for creating documents containing code in different languages, text, visuals.
+- **SPAdes - Toolkit designed for assembly and analysis of sequencing data.
+- **MAFFT - Multiple sequence alignment.
+- **BWA/bwam-mem2 - Software package for mapping DNA sequences against a large reference genome.
+- **SAMtools - Package for manipulating SAM, BAM and CRAM file formats. Used for interacting with sequencing data.
+- **Sektq - tool for processing sequences in FASTA and FASTQ formats.
+- **cat🐱 - Terminal command. Outputs file contents in terminal, combines multiple files into one.
+- **AlphaFold - AI system that predicts a protein's 3D structure from its amino acid sequence.
+- **ChimeraX/PyMOL - Molecular visualisation programs.
 
-## 🧩 Tree Inference & Evolutionary Analysis
-- **BEAST (and add-ons)** – Bayesian time-measured phylogenetic inference; coalescent, demographic, and clock models.
-- **IQ-TREE** – Fast maximum-likelihood phylogenetic inference; supports substitution, partition, and mixture models.
-- **PHYLIP** – Classic package of programs for inferring phylogenies.
-- **HyPhy & Datamonkey** – Hypothesis testing using phylogenies; selection analysis via stochastic evolutionary models. Datamonkey provides a web interface.
-- **RAxML-NG** – High-performance maximum likelihood inference for large datasets.
-- **MrBayes** – Bayesian phylogenetic inference (non-temporal).
-- **Outbreaker2** (R package) – Bayesian reconstruction of transmission trees combining epidemiological and genetic data.
-- **SERAPHIM** (R package) – Study phylogenetically-informed spatial movements.
-
-## 🌍 Phylogenetic & Phylogeographic Visualization
-- **baltic** – Python library for parsing, manipulating, and visualizing phylogenetic trees.
-- **Nextstrain** – Platform for phylodynamic analysis, viral genome tracking, and interactive visualization.
-- **SpreaD3** – Visualization of spatial phylogenetic reconstructions from Bayesian phylogeographic models.
-- **EvoLaps** – Web app for visualizing the spatial and temporal spread of pathogens.
-- **FigTree** – Simple graphical viewer for phylogenetic trees.
-- **iTOL (Interactive Tree of Life)** – Rich web interface for displaying, annotating, and managing phylogenetic trees.
-
-## 📨 Other Useful Lists
-- [A curated list](https://github.com/danielecook/Awesome-Bioinformatics) of bioinformatics software, resources, and libraries.
-- Migle G. shared [her list](https://www.notion.so/Articles-and-tools-3ca72efbd6c64ad89b65fe8bd911c10e) of useful articles and tools.
-- List of categorized software [from Wikipedia](https://en.wikipedia.org/wiki/List_of_bioinformatics_software) 
