@@ -44,7 +44,7 @@
 - **Personal Website** – Good for sharing CV, publications, and projects; increases visibility.  
 
 ## Bioinformatics
-- **Jupyter** Notebook - Interactive, web-based tool for creating documents containing code in different languages, text, visuals.
+- **Jupyter Notebook** - Interactive, web-based tool for creating documents containing code in different languages, text, visuals.
 - **SPAdes** - Toolkit designed for assembly and analysis of sequencing data.
 - **MAFFT** - Multiple sequence alignment.
 - **BWA/bwam-mem2** - Software package for mapping DNA sequences against a large reference genome.
