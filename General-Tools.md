@@ -43,6 +43,8 @@
 - **LinkedIn** – Professional networking, useful for career development.  
 - **Personal Website** – Good for sharing CV, publications, and projects; increases visibility.  
 
+# Bioinformatic Tools
+
 ## 🧩 Tree Inference & Evolutionary Analysis
 - **BEAST (and add-ons)** – Bayesian time-measured phylogenetic inference; coalescent, demographic, and clock models.
 - **IQ-TREE** – Fast maximum-likelihood phylogenetic inference; supports substitution, partition, and mixture models.
