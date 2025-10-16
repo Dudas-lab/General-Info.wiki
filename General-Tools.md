@@ -44,13 +44,13 @@
 - **Personal Website** – Good for sharing CV, publications, and projects; increases visibility.  
 
 ## Bioinformatics
-- **Jupyter Notebook - Interactive, web-based tool for creating documents containing code in different languages, text, visuals.
-- **SPAdes - Toolkit designed for assembly and analysis of sequencing data.
-- **MAFFT - Multiple sequence alignment.
-- **BWA/bwam-mem2 - Software package for mapping DNA sequences against a large reference genome.
-- **SAMtools - Package for manipulating SAM, BAM and CRAM file formats. Used for interacting with sequencing data.
-- **Sektq - tool for processing sequences in FASTA and FASTQ formats.
-- **cat🐱 - Terminal command. Outputs file contents in terminal, combines multiple files into one.
-- **AlphaFold - AI system that predicts a protein's 3D structure from its amino acid sequence.
-- **ChimeraX/PyMOL - Molecular visualisation programs.
+- **Jupyter** Notebook - Interactive, web-based tool for creating documents containing code in different languages, text, visuals.
+- **SPAdes** - Toolkit designed for assembly and analysis of sequencing data.
+- **MAFFT** - Multiple sequence alignment.
+- **BWA/bwam-mem2** - Software package for mapping DNA sequences against a large reference genome.
+- **SAMtools** - Package for manipulating SAM, BAM and CRAM file formats. Used for interacting with sequencing data.
+- **Sektq** - tool for processing sequences in FASTA and FASTQ formats.
+- **cat**🐱 - Terminal command. Outputs file contents in terminal, combines multiple files into one.
+- **AlphaFold** - AI system that predicts a protein's 3D structure from its amino acid sequence.
+- **ChimeraX/PyMOL** - Molecular visualisation programs.
 
