@@ -50,7 +50,7 @@
 - **BWA/bwam-mem2** - Software package for mapping DNA sequences against a large reference genome.
 - **SAMtools** - Package for manipulating SAM, BAM and CRAM file formats. Used for interacting with sequencing data.
 - **Sektq** - tool for processing sequences in FASTA and FASTQ formats.
-- **cat**🐈 - Terminal command. Outputs file contents in terminal, combines multiple files into one.
+- **cat**🐈 - Terminal command. Outputs file contents in terminal, combines multiple files into one. (Unix-like systems)
 - **AlphaFold** - AI system that predicts a protein's 3D structure from its amino acid sequence.
 - **ChimeraX/PyMOL** - Molecular visualisation programs.
 
