@@ -1,8 +1,11 @@
 # General procedure
-List of products should be discussed with Milda Norkiene (or Gytis Dudas).
-After contacting dedicated manager of company of interest with your order, Milda Norkiene or Gytis Dudas need to sign the order conformation (not always required)
+1. The list of products should be discussed with Milda Norkienė or Gytis Dudas.
+2. After contacting dedicated manager of the company of interest with your order, Milda Norkienė or Gytis Dudas must sign the order confirmation (not always required).
+3. After receiving your order, you need to bring **invoice** and **handover act** to be signed by Milda Norkienė or Gytis Dudas, depending on which funds are used. Signed documents should then be delivered or send to the administrator, Danutė Noreikienė (danute.noreikiene@bti.vu.lt). All invoices have to be paid during 30 day period.
+
+You must ensure that both the invoice and the handover act are obtained. If the supplier dosn't send the required documents within a couple of weeks, you should remind the company's manager.
 
 # Ordering contacts
-Thermo Fisher Scientific: ltvil.customer@thermofisher.com
-DNA sequences: info@northspeed-biotech.eu (doesn't confirm you order, just delivers products)
-Sequencing without primers (plasmids, amplicons, etc.): orders@seqvision.com
+* Thermo Fisher Scientific: ltvil.customer@thermofisher.com 
+* DNA sequences: info@northspeed-biotech.eu (doesn't confirm you order, just delivers products)
+* Sequencing without primers (plasmids, amplicons, etc.): orders@seqvision.com (before the first order you need to register and get your own unique code)
