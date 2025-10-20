@@ -7,5 +7,5 @@ You must ensure that both the invoice and the handover act are obtained. If the 
 
 # Ordering contacts
 * Thermo Fisher Scientific: ltvil.customer@thermofisher.com 
-* DNA sequences: info@northspeed-biotech.eu (doesn't confirm you order, just delivers products)
+* DNA sequences: info@northspeed-biotech.eu (doesn't confirm your order, just delivers products)
 * Sequencing without primers (plasmids, amplicons, etc.): orders@seqvision.com (before the first order you need to register and get your own unique code)
