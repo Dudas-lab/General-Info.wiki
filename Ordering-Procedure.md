@@ -1,7 +1,7 @@
 # General procedure
 1. The list of products should be discussed with Milda Norkienė or Gytis Dudas.
 2. After contacting dedicated manager of the company of interest with your order, Milda Norkienė or Gytis Dudas must sign the order confirmation (not always required).
-3. After receiving your order, you need to bring **invoice** and **handover act** to be signed by Milda Norkienė or Gytis Dudas, depending on which funds are used. Signed documents should then be delivered or send to the administrator, Danutė Noreikienė (danute.noreikiene@bti.vu.lt). All invoices have to be paid during 30 day period.
+3. After receiving your order, you need to bring **invoice** and **handover act** to be signed by Milda Norkienė or Gytis Dudas, depending on which funds are used. Signed documents should then be delivered or send to the administrator, Danutė Noreikienė (danute.noreikiene@bti.vu.lt). All invoices have to be paid **during 30 day period**.
 
 You must ensure that both the invoice and the handover act are obtained. If the supplier dosn't send the required documents within a couple of weeks, you should remind the company's manager.
 
