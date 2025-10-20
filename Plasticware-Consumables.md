@@ -1,0 +1,1 @@
+**NovaNatura ** (filtered tips in boxes, petri plates, tissue culture plastic, long pipettes (5ml, 10ml, 25ml), 50ml Falcone tubes, filters, PDS250 disinfectant, RNAse away surface decontaminator, PCR micro tubes, Luciferase kits, Sartorius pipettes and tips) contact ``augustina@novabio.lt`` for purchase order.
