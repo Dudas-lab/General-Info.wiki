@@ -1,0 +1,3 @@
+**Labochema** (hydrochloric acid, acetic acid, 2-propanol, methanol, sodium hydroxide)-contact info@labochema.lt and get the Purchase proposal.
+**Grida** (syringes, DMSO, Fetal Bovine Serum, Carl Roth cryogenic vials T311-1, Roti-Quant Bradford reagent (ROTH) 5x, Eppendorf vials original)- labor@grida.lt contact for purchase offer.
+**FischerScientific** (Formaldehyde, 500GR Agarose broad separation range for DNA/RNA, Glycin, Glycerin 99%, SDS 99%, Tween 20, TRIS base) sales.lt@thermofisher.com contact for purchase offers.
