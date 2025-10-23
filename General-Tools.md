@@ -21,7 +21,8 @@
 - **ColorBrewer2** – Curated color schemes optimized for maps/figures, colorblind-friendly.  
 - **Viz Palette** – Test palettes across different vision types, including colorblindness.  
 - **Colormind.io / Bootstrap** – AI-generated color palettes for web/figure design.  
-- **FriendsDon’tLetFriendsUseBadColors** – GitHub repo with guidelines/examples for scientific figure color choices.  
+- **FriendsDon’tLetFriendsUseBadColors** – GitHub repo with guidelines/examples for scientific figure color choices.
+- **FriendsDon'tLetFriendsMakeBadGraphs** – GitHub repository with guidelines/examples for common data visualization mistakes.
 
 ## 📝 Writing & Editing
 - **Overleaf** – Collaborative online LaTeX editor, excellent for manuscripts and theses.  
@@ -45,6 +46,9 @@
 
 ## Bioinformatics
 - **Jupyter Notebook** - Interactive, web-based tool for creating documents containing code in different languages, text, visuals.
+- **VS Code** - Lightweight source-code editor supporting multiple languages, debugging, and Git integration, highly extensible via plugins.
+- **Positron** - A data science IDE built upon VS Code by the RStudio (Posit) developers. Deep integration with Conda, easy variable inspection, streamlined data visualization, built-in support for common code formatters (Black/Air), SSH connectivity, and integrated AI assistance (Github Copilot/Claude).
+- **GitKraken** - A desktop client providing a visual, user-friendly interface for interacting with GitHub repositories.
 - **SPAdes** - Toolkit designed for assembly and analysis of sequencing data.
 - **MAFFT** - Multiple sequence alignment.
 - **BWA/bwam-mem2** - Software package for mapping DNA sequences against a large reference genome.
@@ -53,4 +57,5 @@
 - **cat**🐈 - Terminal command. Outputs file contents in terminal, combines multiple files into one. (Unix-like systems)
 - **AlphaFold** - AI system that predicts a protein's 3D structure from its amino acid sequence.
 - **ChimeraX/PyMOL** - Molecular visualisation programs.
+- **Geneious Prime** - Java based app for working with molecular biology data - search, manipulate, annotate, align (+tree) sequence data. Free (limited) version is available.
 
