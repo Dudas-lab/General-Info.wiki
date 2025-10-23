@@ -52,6 +52,7 @@ This page is dedicated to wet lab help.
 <ul>
   <li><a href="Linux-subsystems">Linux subsystems</a></li>
   <li><a href="Conda">Conda</a></li>
+  <li><a href="Git">Git</a></li>
   <li><a href="Servers and SSH keys">Servers and SSH keys</a></li>
 </ul>
 
