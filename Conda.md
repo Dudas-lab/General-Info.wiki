@@ -30,21 +30,41 @@ Right now, you should be seeing (base) at the terminal which means you are now i
 
 ## Environments?
 
+Bioinformatics filed is filled with new and out-dated tools that is still in being use. Most of the time, dependencies of these tools will create a version conflict. To avoid this issue, you can create specific environments for different tools and use these environments when you run this tools. It is not advised to use base as for your project if you care for your insanity. To create an environment: 
 
+~~~
+#You dont have specify package or version but it is needed sometimes. However, it is advised to install packages during environment creation. 
+conda create --name env_name package OR package=version
+~~~
 
+To install packages:
+~~~
+conda install package_name -c channel_if_you_want
+~~~
 
+To list available environments: 
+~~~
+conda env list
+~~~
+
+Sometimes, your environment needs to be activated with a script. If you were able to modify .bashrc profile for conda initialization at the start you dont have, but if you couldn't, activate your environment at the start of your script by:
 ~~~
 source ./miniconda3/bin/activate your_env
 ~~~
+You can also create .yml file from your environment to share while the environment is active:
+~~~
+conda env export > environment.yml
+~~~
+For further information [LINK](https://www.anaconda.com/docs/getting-started/working-with-conda/environments#activating-an-environment)
 
-Things to add:
-- what is conda
+## [Channels](https://www.anaconda.com/docs/getting-started/working-with-conda/channels)
 
+Miniconda uses channels which are URLs of package databases to install packages. You can see your available channels by:
+~~~
+conda config --show channels
+~~~
+Miniconda prioritize first entry in channels page when installing packages. To add more channels:
+~~~
+conda config --add channels #bioconda #conda-forge
+~~~
 
-
-- setting up conda on linux
-- basic comands
-  - creating/removing environments
-  - downloading packages
-  - mamba
-- what to avoid (enviorment inside the enviorment and modifying base)
