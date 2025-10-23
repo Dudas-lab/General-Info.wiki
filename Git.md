@@ -126,4 +126,5 @@ This only needs to be done once. Pushing changes to a remote repository in the f
 ### More resources
 
 An collection of seasy to understand guides: [W3Schools - Git](https://www.w3schools.com/git/)
+
 A quick visual demonstration of some git commands in action: [Git It? How to use Git and Github](https://www.youtube.com/watch?v=HkdAHXoRtos)
