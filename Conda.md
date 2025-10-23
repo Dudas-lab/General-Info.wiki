@@ -65,6 +65,6 @@ conda config --show channels
 ~~~
 Miniconda prioritize first entry in channels page when installing packages. To add more channels:
 ~~~
-conda config --add channels #bioconda #conda-forge
+conda config --add channels channel_tag(bioconda or etc.)
 ~~~
 
