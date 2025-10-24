@@ -1,7 +1,3 @@
-# Recommended Reading Materials
-
----
-
 ## Academic books
 - **[The Phylogenetic Handbook: A Practical Approach to Phylogenetic Analysis and Hypothesis Testing](https://www.amazon.com/Phylogenetic-Handbook-Practical-Approach-Hypothesis/dp/0521730716)**  
   Philippe Lemey, Marco Salemi, and Anne-Mieke Vandamme. Cambridge University Press, 2009.
@@ -26,6 +22,5 @@
   Claus O. Wilke. O’Reilly Media, Inc, 2019.
 
 ---
-
 
 ## General recommended books
