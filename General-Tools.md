@@ -58,4 +58,9 @@
 - **AlphaFold** - AI system that predicts a protein's 3D structure from its amino acid sequence.
 - **ChimeraX/PyMOL** - Molecular visualisation programs.
 - **Geneious Prime** - Java based app for working with molecular biology data - search, manipulate, annotate, align (+tree) sequence data. Free (limited) version is available.
-
+- **Code Style Guides** - Project structure and formatting standards for Python and R code:
+   * src/ – for Python and R scripts.
+   * env/ – for Conda environment YAML files.
+   * schema/ – for input file schemas.
+   * Check Snakefile and config.yml in the directory.
+   * [Snakemake Best Practices](https://snakemake.readthedocs.io/en/stable/snakefiles/best_practices.html); [Python Style Guide](https://docs.python-guide.org/writing/style/); [Tidyverse ggplot2 Style Guide](https://style.tidyverse.org/ggplot2.html)
