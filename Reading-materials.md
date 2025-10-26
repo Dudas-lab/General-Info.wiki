@@ -21,44 +21,44 @@
 - **[Fundamentals of Data Visualization](https://clauswilke.com/dataviz/)**  
   Claus O. Wilke. O’Reilly Media, Inc, 2019.
 
-- **[Bioinformatics algorithm](https://www.bioinformaticsalgorithms.org/)**
+- **[Bioinformatics algorithm](https://www.bioinformaticsalgorithms.org/)**  
   Phillip Compeau, Pavel Pevzner. 2018.
 
-- **[Biological sequence analysis](https://www.cambridge.org/core/books/biological-sequence-analysis/921BB7B78B745198829EF96BC7E0F29D)**
+- **[Biological sequence analysis](https://www.cambridge.org/core/books/biological-sequence-analysis/921BB7B78B745198829EF96BC7E0F29D)**  
   Richard Durbin, Sean R. Eddy, Anders Krogh, Graeme Mitchison. Cambridge University Press, 2012.
 
 ---
 
 ## General recommended books
 
-- **[I Contain Multitudes: The Microbes Within Us and a Grander View of Life](https://www.amazon.com/Contain-Multitudes-Microbes-Within-Grander/dp/0062368591)**
+- **[I Contain Multitudes: The Microbes Within Us and a Grander View of Life](https://www.amazon.com/Contain-Multitudes-Microbes-Within-Grander/dp/0062368591)**  
   Ed Yong. 2016.
 
-- **[The Gene: An Intimate History](https://www.amazon.de/Gene-Intimate-History-Siddhartha-Mukherjee/dp/1476733503)**
+- **[The Gene: An Intimate History](https://www.amazon.de/Gene-Intimate-History-Siddhartha-Mukherjee/dp/1476733503)**  
   Siddhartha Mukherjee. 2016.
 
-- **[Invisible Women](https://www.amazon.de/Invisible-Women-Exposing-World-Designed/dp/1784741728)**
+- **[Invisible Women](https://www.amazon.de/Invisible-Women-Exposing-World-Designed/dp/1784741728)**  
   Caroline Criado Perez. 2019.
 
-- **[The Anxious Generation: How the Great Rewiring of Childhood Is Causing an Epidemic of Mental Illness](https://www.amazon.de/-/en/Anxious-Generation-Rewiring-Childhood-Epidemic/dp/0593655036)**
+- **[The Anxious Generation: How the Great Rewiring of Childhood Is Causing an Epidemic of Mental Illness](https://www.amazon.de/-/en/Anxious-Generation-Rewiring-Childhood-Epidemic/dp/0593655036)**  
   Jonathan Haidt. 2024.
 
-- **[Factfulness](https://www.amazon.de/-/en/Factfulness-Reasons-World-Things-Better/dp/1250107814)**
-   Hans Rosling, Ola Rosling, Anna Rosling Rönnlund. 2018.
+- **[Factfulness](https://www.amazon.de/-/en/Factfulness-Reasons-World-Things-Better/dp/1250107814)**  
+  Hans Rosling, Ola Rosling, Anna Rosling Rönnlund. 2018.
 
-- **[Bad Blood](https://www.amazon.de/Bad-Blood-Geschichte-gr%C3%B6%C3%9Ften-SPIEGEL-Buch/dp/3421048231)**
+- **[Bad Blood](https://www.amazon.de/Bad-Blood-Geschichte-gr%C3%B6%C3%9Ften-SPIEGEL-Buch/dp/3421048231)**  
   John Carreyrou, Karlheinz Dürr. 2019.
 
 ---
 
 ## Podcasts
 
-- **[MicroBinfie Podcast](https://microbinfie.github.io/)**
-  Hosts: Nabil-Fareed Alikhan, Lee Katz, Andrew Page.
+- **[MicroBinfie Podcast](https://microbinfie.github.io/)**  
+  Hosts: Nabil-Fareed Alikhan, Lee Katz, Andrew Page.  
   Also available on Spotify.
 
-- **[Science Vs](https://open.spotify.com/show/5lY4b5PGOvMuOYOjOVEcb9)**
+- **[Science Vs](https://open.spotify.com/show/5lY4b5PGOvMuOYOjOVEcb9)**  
   Host: Wendy Zukerman.
 
-- **[Beyond the abstract](https://beyondtheabstract.captivate.fm/)**
+- **[Beyond the abstract](https://beyondtheabstract.captivate.fm/)**  
   Hosts: Derek Sung, Ellen White, Dan Weiner.
