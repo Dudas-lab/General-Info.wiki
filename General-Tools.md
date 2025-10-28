@@ -37,28 +37,28 @@
 - [**Logan Search**](https://logan-search.org/dashboard) – Fast sequence homology search engine.  
 - [**PebbleScout**](https://pebblescout.ncbi.nlm.nih.gov/#view=search) – Tool for exploring metagenomic datasets.  
 - [**HHpred**](https://toolkit.tuebingen.mpg.de/tools/hhpred) – Protein homology detection and structure prediction server.  
-- [**sourmash**] – MinHash-based tool for genome/metagenome comparison.  
+- [**sourmash**](https://sourmash.readthedocs.io/en/latest/) – MinHash-based tool for genome/metagenome comparison.  
 
 ## 🌐 Networking & Visibility
-- **Bluesky** – Decentralized social platform, increasingly used for academic discussions.  
-- **LinkedIn** – Professional networking, useful for career development.  
+- [**Bluesky**](https://bsky.app/) – Decentralized social platform, increasingly used for academic discussions.  
+- [**LinkedIn**](https://lt.linkedin.com/) – Professional networking, useful for career development.  
 - **Personal Website** – Good for sharing CV, publications, and projects; increases visibility.  
 
 ## Bioinformatics
-- **Jupyter Notebook** - Interactive, web-based tool for creating documents containing code in different languages, text, visuals.
+- [**Jupyter Notebook**](https://jupyter.org/) - Interactive, web-based tool for creating documents containing code in different languages, text, visuals.
 - [**VS Code**](https://code.visualstudio.com/) - Lightweight source-code editor supporting multiple languages, debugging, and Git integration, highly extensible via plugins.
 - [**Positron**](https://positron.posit.co/) - A data science IDE built upon VS Code by the RStudio (Posit) developers. Deep integration with Conda, easy variable inspection, streamlined data visualization, built-in support for common code formatters (Black/Air), SSH connectivity, and integrated AI assistance (Github Copilot/Claude).
 - [**GitKraken**](https://www.gitkraken.com/) - A desktop client providing a visual, user-friendly interface for interacting with GitHub repositories.
-- **SPAdes** - Toolkit designed for assembly and analysis of sequencing data.
-- **MAFFT** - Multiple sequence alignment.
-- **BWA/bwam-mem2** - Software package for mapping DNA sequences against a large reference genome.
-- **SAMtools** - Package for manipulating SAM, BAM and CRAM file formats. Used for interacting with sequencing data.
-- **Sektq** - tool for processing sequences in FASTA and FASTQ formats.
+- [**SPAdes**](https://github.com/ablab/spades) - Toolkit designed for assembly and analysis of sequencing data.
+- [**MAFFT**](https://mafft.cbrc.jp/alignment/server/index.html) - Multiple sequence alignment.
+- [**BWA/bwa-mem2**](https://github.com/bwa-mem2/bwa-mem2) - Software package for mapping DNA sequences against a large reference genome.
+- [**SAMtools**](https://www.htslib.org/) - Package for manipulating SAM, BAM and CRAM file formats. Used for interacting with sequencing data.
+- [**Seqtk**](https://github.com/lh3/seqtk) - tool for processing sequences in FASTA and FASTQ formats.
 - **cat**🐈 - Terminal command. Outputs file contents in terminal, combines multiple files into one. (Unix-like systems)
-- **AlphaFold** - AI system that predicts a protein's 3D structure from its amino acid sequence.
-- **ChimeraX/PyMOL** - Molecular visualisation programs.
+- [**AlphaFold**](https://alphafoldserver.com/) - AI system that predicts a protein's 3D structure from its amino acid sequence.
+- **[ChimeraX](https://www.cgl.ucsf.edu/chimerax/download.html)/PyMOL(https://github.com/schrodinger/pymol-open-source)** - Molecular visualisation programs.
 - [**Geneious Prime**](https://www.geneious.com/) - Java based app for working with molecular biology data - search, manipulate, annotate, align (+tree) sequence data. Free (limited) version is available.
-- **Code Style Guides** - Project structure and formatting standards for Python and R code:
+- [**Code Style Guides**](https://google.github.io/styleguide/) - Project structure and formatting standards for Python and R code:
    * src/ – for Python and R scripts.
    * env/ – for Conda environment YAML files.
    * schema/ – for input file schemas.
