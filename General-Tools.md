@@ -1,5 +1,8 @@
 # General Tools
 
+## 🎓 Vilnius University
+- [**VU style guide**](https://www.vu.lt/en/about-vu/vu-brand-style-guidelines) - VU logos, colours, typefaces, and slide templates conveniently in one place.
+
 ## 🧾 Note-taking & Organization
 - [**Notion**](https://www.notion.com/) – Flexible workspace for notes, project management, and databases. Great for collaborative lab wikis and organizing research projects.  
 - [**Joplin**](https://joplinapp.org/) – Open-source alternative for note-taking and knowledge management, with Markdown support and good for offline use.  
@@ -44,7 +47,7 @@
 - [**LinkedIn**](https://lt.linkedin.com/) – Professional networking, useful for career development.  
 - **Personal Website** – Good for sharing CV, publications, and projects; increases visibility.  
 
-## Bioinformatics
+## 💻 Bioinformatics
 - [**Jupyter Notebook**](https://jupyter.org/) - Interactive, web-based tool for creating documents containing code in different languages, text, visuals.
 - [**VS Code**](https://code.visualstudio.com/) - Lightweight source-code editor supporting multiple languages, debugging, and Git integration, highly extensible via plugins.
 - [**Positron**](https://positron.posit.co/) - A data science IDE built upon VS Code by the RStudio (Posit) developers. Deep integration with Conda, easy variable inspection, streamlined data visualization, built-in support for common code formatters (Black/Air), SSH connectivity, and integrated AI assistance (Github Copilot/Claude).
