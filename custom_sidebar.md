@@ -72,7 +72,7 @@ This page is dedicated to wet lab help.
 <!-- GENERAL TOOLS -->
 <summary><h2><a href="General-Tools">General Tools</a></h2></summary>
 <!-- READING MATERIALS -->
-<summary><a href="Reading-materials">Reading Materials</a></summary>
+<summary><h2><a href="Reading-materials">Reading Materials</a></h2></summary>
 
 
 
