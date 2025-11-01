@@ -66,12 +66,13 @@ This page is dedicated to wet lab help.
 <ul>
   <li><a href="Key-Reviews-&-Methodology-Papers">Key Reviews & Methodology Papers</a></li>
   <li><a href="Citation-Managers">Citation Managers</a></li>
-  <li><a href="Reading-materials">Reading Materials</a></li>
 </ul>
 </details>
 
 <!-- GENERAL TOOLS -->
 <summary><h2><a href="General-Tools">General Tools</a></h2></summary>
+<!-- READING MATERIALS -->
+<summary><a href="Reading-materials">Reading Materials</a></summary>
 
 
 
