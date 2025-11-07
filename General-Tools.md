@@ -55,11 +55,11 @@
 - [**SPAdes**](https://github.com/ablab/spades) - Toolkit designed for assembly and analysis of sequencing data.
 - [**MAFFT**](https://mafft.cbrc.jp/alignment/server/index.html) - Multiple sequence alignment ([link](https://github.com/GSLBiotech/mafft) to command-line tool).
 - [**BWA/bwa-mem2**](https://github.com/bwa-mem2/bwa-mem2) - Software package for mapping DNA sequences against a large reference genome.
-- [**SAMtools**](https://www.htslib.org/) - Package for manipulating SAM, BAM and CRAM file formats. Used for interacting with sequencing data.
+- [**SAMtools**](https://www.htslib.org/) - Package for manipulating SAM, BAM and CRAM file formats. Used for interacting with sequencing data ([github link](https://github.com/samtools/samtools)).
 - [**Seqtk**](https://github.com/lh3/seqtk) - tool for processing sequences in FASTA and FASTQ formats.
 - **cat**🐈 - Terminal command. Outputs file contents in terminal, combines multiple files into one. (Unix-like systems)
 - [**AlphaFold**](https://alphafoldserver.com/) - AI system that predicts a protein's 3D structure from its amino acid sequence.
-- **[ChimeraX](https://www.cgl.ucsf.edu/chimerax/download.html)/PyMOL(https://github.com/schrodinger/pymol-open-source)** - Molecular visualisation programs.
+- **[ChimeraX](https://www.cgl.ucsf.edu/chimerax/download.html)/[PyMOL](https://github.com/schrodinger/pymol-open-source)** - Molecular visualisation programs.
 - [**Geneious Prime**](https://www.geneious.com/) - Java based app for working with molecular biology data - search, manipulate, annotate, align (+tree) sequence data. Free (limited) version is available.
 - [**Code Style Guides**](https://google.github.io/styleguide/) - Project structure and formatting standards for Python and R code:
    * src/ – for Python and R scripts.
