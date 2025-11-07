@@ -53,7 +53,7 @@
 - [**Positron**](https://positron.posit.co/) - A data science IDE built upon VS Code by the RStudio (Posit) developers. Deep integration with Conda, easy variable inspection, streamlined data visualization, built-in support for common code formatters (Black/Air), SSH connectivity, and integrated AI assistance (Github Copilot/Claude).
 - [**GitKraken**](https://www.gitkraken.com/) - A desktop client providing a visual, user-friendly interface for interacting with GitHub repositories.
 - [**SPAdes**](https://github.com/ablab/spades) - Toolkit designed for assembly and analysis of sequencing data.
-- [**MAFFT**](https://mafft.cbrc.jp/alignment/server/index.html) - Multiple sequence alignment.
+- [**MAFFT**](https://mafft.cbrc.jp/alignment/server/index.html) - Multiple sequence alignment ([link](https://github.com/GSLBiotech/mafft) to command-line tool)
 - [**BWA/bwa-mem2**](https://github.com/bwa-mem2/bwa-mem2) - Software package for mapping DNA sequences against a large reference genome.
 - [**SAMtools**](https://www.htslib.org/) - Package for manipulating SAM, BAM and CRAM file formats. Used for interacting with sequencing data.
 - [**Seqtk**](https://github.com/lh3/seqtk) - tool for processing sequences in FASTA and FASTQ formats.
