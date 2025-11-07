@@ -59,7 +59,7 @@
 - [**Seqtk**](https://github.com/lh3/seqtk) - tool for processing sequences in FASTA and FASTQ formats.
 - **cat**🐈 - Terminal command. Outputs file contents in terminal, combines multiple files into one. (Unix-like systems)
 - [**AlphaFold**](https://alphafoldserver.com/) - AI system that predicts a protein's 3D structure from its amino acid sequence.
-- **[ChimeraX](https://www.cgl.ucsf.edu/chimerax/download.html)/[PyMOL](https://github.com/schrodinger/pymol-open-source)** - Molecular visualisation programs.
+- **[ChimeraX](https://www.cgl.ucsf.edu/chimerax/download.html)/[PyMOL](https://github.com/schrodinger/pymol-open-source)** - Molecular visualisation programs ([link](https://www.pymol.org/) to not open-source PyMOL - license is needed).
 - [**Geneious Prime**](https://www.geneious.com/) - Java based app for working with molecular biology data - search, manipulate, annotate, align (+tree) sequence data. Free (limited) version is available.
 - [**Code Style Guides**](https://google.github.io/styleguide/) - Project structure and formatting standards for Python and R code:
    * src/ – for Python and R scripts.
