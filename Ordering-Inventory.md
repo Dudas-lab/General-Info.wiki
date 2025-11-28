@@ -1,0 +1,1 @@
+Please fill the information about ordering inventory.
