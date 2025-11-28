@@ -56,6 +56,13 @@ This page is dedicated to wet lab help.
   <li><a href="Servers and SSH keys">Servers and SSH keys</a></li>
 </ul>
 
+<h2>Ordering office equipment</h2>
+<ul>
+  <li><a href="Small electronics">Small electronics</a></li>
+  <li><a href="Big Electronics">Big Electronics</a></li>
+  <li><a href="Furniture">Git</a></li>
+</ul>
+
 
 <!-- GENERAL TOOLS -->
 <summary><h2><a href="General-Tools">General Tools</a></h2></summary>
