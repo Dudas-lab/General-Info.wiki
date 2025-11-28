@@ -60,7 +60,7 @@ This page is dedicated to wet lab help.
 <ul>
   <li><a href="Small electronics">Small electronics</a></li>
   <li><a href="Big Electronics">Big Electronics</a></li>
-  <li><a href="Furniture">Git</a></li>
+  <li><a href="Furniture">Furniture</a></li>
 </ul>
 
 
