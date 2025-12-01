@@ -63,6 +63,8 @@ This page is dedicated to wet lab help.
   <li><a href="Furniture">Furniture</a></li>
 </ul>
 
+</details>
+
 
 <!-- GENERAL TOOLS -->
 <summary><h2><a href="General-Tools">General Tools</a></h2></summary>
