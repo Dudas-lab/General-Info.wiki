@@ -4,7 +4,8 @@ This page provides quick access to the lab’s shared calendars for events and m
 
 ---
 
-## Lab Events Calendar
+**Lab Events Calendar**
+
 Use this calendar to view upcoming lab events, deadlines, and group activities.
 
 **Link:**  
@@ -12,7 +13,8 @@ Use this calendar to view upcoming lab events, deadlines, and group activities.
 
 ---
 
-## Lab Meeting Presentation Calendar
+**Lab Meeting Presentation Calendar**
+
 This sheet tracks upcoming presentation slots for lab meetings.  
 Use it to sign up or check who is presenting next.
 
