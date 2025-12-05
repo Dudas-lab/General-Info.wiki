@@ -1,0 +1,1 @@
+For something more expensive, consult Darius Lingė (darius.linge@bti.vu.lt). From 2025 November 3rd. he is responsible for consulting and administration for IT equipment.
