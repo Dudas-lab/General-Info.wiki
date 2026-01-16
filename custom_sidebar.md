@@ -62,6 +62,7 @@ This page is dedicated to wet lab help.
   <li><a href="Small electronics">Small electronics</a></li>
   <li><a href="Big Electronics">Big Electronics</a></li>
   <li><a href="Furniture">Furniture</a></li>
+  <li><a href="Software licenses">Software licenses</a></li>
 </ul>
 
 </details>
