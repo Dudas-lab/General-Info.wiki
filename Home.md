@@ -36,6 +36,7 @@
   - Class / Interest: Wet lab. _Orthomyxoviridae_ and _Polyomaviridae_.
   - Handles: [Github](https://github.com/MoniRep), [ResearchGate](https://www.researchgate.net/profile/Monika-Repsyte-3?ev=hdr_xprf)
 - Safina Abdul Razzak-SAR (MG)
+  - Office no.: C467
   - Email: safina.razzak@bti.stud.vu.lt; safina.arazzak@gmail.com
   - Class / Interest: Dry lab. PhD, First Year / cgMLST of Achromobacter sp.; Evolution of opportunistic bacteria, mainly, how opportunistic bacteria adapt to the host environment (homosapien) and evolve during chronic infections (TB/CF). 
   - Handles: [Github](https://github.com/safinaARK), [LinkedIn](https://www.linkedin.com/in/safina-abdul-razzak/)
