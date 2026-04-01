@@ -41,6 +41,10 @@
   - Class / Interest: Dry lab. PhD, First Year / cgMLST of Achromobacter sp.; Evolution of opportunistic bacteria, mainly, how opportunistic bacteria adapt to the host environment (homosapien) and evolve during chronic infections (TB/CF). 
   - Handles: [Github](https://github.com/safinaARK), [LinkedIn](https://www.linkedin.com/in/safina-abdul-razzak/)
 - Bushran Iqbal (GD)
+ - Office no: C469
+  - Email: noor.iqbal@bti.stud.vu.lt; iqbalbushran@gmail.com
+  - Class / Interest: Wet Lab/ Dry Lab. PhD First Year - Wuhan Mosquito Virus-6 (WuMV-6)/Development of a genome amplification PCR for all 8 segments of the WuMV-6.
+  - Handles: [Github](https://github.com/Bushran-2024), [LinkedIn](https://www.linkedin.com/in/bushran-noor-405585135/), [Google Scholar](https://scholar.google.com/citations?user=3r5SETYAAAAJ&hl=en), [ResearchGate](https://www.researchgate.net/profile/Bushran-N-Iqbal?ev=hdr_xprf), [Web of Science](https://www.webofscience.com/wos/author/record/OML-5354-2025), [ORCID](https://orcid.org/my-orcid?orcid=0000-0002-6299-9556)
 
 ## MSc students
 - Indrė Blagnytė (GD)
