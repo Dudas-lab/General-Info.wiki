@@ -58,14 +58,67 @@ Where to do it: At your local Eldership office (Seniūnija) in the district wher
 Also at - https://share.google/cGyicZJeaSjBZJmGN (International House Vilnius) - It takes Just 5 minutes to get it done!!
 
 What you need?
+
 Your passport and TRP card.
 If living in a University Dormitory: A confirmation letter or accommodation agreement from the dormitory administration.
 If renting a private apartment: A signed rental agreement. The landlord must also give their consent. 
 Note: Always ensure your landlord agrees to let you declare your residence there before you sign the lease!
 
+### First Steps Upon Arrival 
 
+Getting connected and moving around on day one.
 
+Getting a SIM Card:
 
-### Public Transport
-### Markets - Stores
-### Student card - https://www.vu.lt/site_files/DRS/Doctoral_Studies/Short_information.pdf
+Prepaid options available at any supermarket or kiosk.
+Popular providers: Ežys, Pildyk, Labas, Telia, Tele2, Bite.
+
+Public Transportation:
+
+Apps to download: Trafi (essential for route planning and tickets in Vilnius/Kaunas), m.Ticket (Vilnius), Žiogas (Kaunas).
+Intercity travel: Trains (LTG Link) and buses (autobusubilietai.lt).
+
+Ride-Hailing Apps: Bolt and Uber (Bolt is much more widely used for both rides and food delivery).
+
+### Financial & Administrative 
+
+Setting up your daily life essentials.
+
+Student Identification:
+
+LSP (Lietuvos Studento Pažymėjimas): The official Lithuanian Student Identity Card. Crucial for massive discounts on public transport (up to 80%).
+ISIC (International Student Identity Card): Optional but good for international discounts.
+
+Opening a Bank Account:
+
+Traditional banks - Swedbank, SEB, Luminor
+
+Digital alternatives: Revolut or Paysera (Very popular, easier to set up, and widely accepted in Lithuania).
+
+###  Housing & Accommodation 
+
+Where to live and how to find it.
+
+University Dormitories: How to apply, costs, and what is usually included (utilities, internet).
+Renting Privately:
+
+Popular portals: Aruodas.lt, Domoplius.lt.
+
+Things to know: Typical deposit amounts (1-2 months), utility costs in winter (heating can be expensive), and the importance of a signed rental agreement for TRP registration.
+
+### Everyday Life in Lithuania 
+
+Food, weather, and culture.
+
+Supermarkets: Overview of stores from budget to premium (Lidl, Maxima, Iki, Rimi, Norfa).
+
+Weather & Clothing:
+
+Expect four distinct seasons.
+Winter prep: the need for warm, waterproof winter coats, thermal layers, and good boots (November - March).
+
+Language Basics:
+
+While younger Lithuanians speak excellent English, learning a few basic phrases (Labas - Hello, Ačiū - Thank you) goes a long way.
+
+Tap Water: Reassure newcomers that tap water in Lithuania is extremely clean and safe to drink!
