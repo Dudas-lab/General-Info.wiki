@@ -78,7 +78,10 @@
   - Class / Interest: Dry lab. 1nd year - Biochemistry BSc, Bioinformatics (Minor studies)
   - Handles: [Github](https://github.com/rovasjustinas)
 - Urtė Vizgirdaitė (GD)
-
+- Emilija Ivanauskaitė (GD)
+  - Email: emilija.ivanauskaite@mif.stud.vu.lt
+  - Class / Interest: Dry lab. 2nd year - Bioinformatics BSc
+  - Handles: [Github](https://github.com/Emi-iv)
 ## Alumni
 
 ### MSc students
