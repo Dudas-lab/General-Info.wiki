@@ -1,5 +1,17 @@
 ## **Main categories**
 
+<!-- HACKATHON 2026 -->
+
+<summary><h2>HACKATHON 2026</h2></summary>
+
+<h3><a href="https://github.com/Dudas-lab/General-Info/wiki/Data-managment">Data Managment</href></h3>
+<h3><a href="https://github.com/Dudas-lab/General-Info/wiki/Code-managment">Code Managment</href></h3>
+<h3><a href="https://github.com/Dudas-lab/General-Info/wiki/Lab-procedures">Lab Procedures</href></h3>
+
+
+<!-- CLOSE HACKATHON 2026 HERE -->
+
+
 <!-- HOME -->
 
 <summary><h2>Home</h2></summary>
