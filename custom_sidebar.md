@@ -30,6 +30,7 @@ This page is dedicated to wet lab help.
   <li><a href="Waste-Disposal">Waste Disposal</a></li>
   <li><a href="Ordering-Inventory">Ordering & Inventory</a></li>
   <li><a href="Cleaning-Maintenance">Cleaning & Maintenance</a></li>
+  <li><a href="Lab protocol & notes management</a></li>
 </ul>
 
 <h2>Collaborators</h2>
@@ -62,6 +63,12 @@ This page is dedicated to wet lab help.
   <li><a href="Big Electronics">Big Electronics</a></li>
   <li><a href="Furniture">Furniture</a></li>
   <li><a href="Software licenses">Software licenses</a></li>
+</ul>
+
+<h2>Procedures</h2>
+<ul>
+  <li><a href="Data management</a></li>
+  <li><a href="Code management</a></li>
 </ul>
 
 </details>
