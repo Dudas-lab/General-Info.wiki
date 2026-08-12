@@ -44,8 +44,6 @@ This page is dedicated to wet lab help.
   <li><a href="Cleaning-Maintenance">Cleaning & Maintenance</a></li>
 </ul>
 
-<h2>Collaborators</h2>
-
 <h2>Suppliers</h2>
 <ul>
   <li><a href="Chemical-Reagent-Suppliers">Chemical & Reagent Suppliers</a></li>
