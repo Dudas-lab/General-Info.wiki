@@ -60,7 +60,7 @@
     * Usage examples
     * Contact information or repository owner
  * License information (if any)
-* Use Semantic (Versioning 2.0.0)[https://semver.org]: 
+* Use Semantic [Versioning 2.0.0](https://semver.org): 
   * Format: `MAJOR.MINOR.PATCH`:
     * `MAJOR` - incompatible usage/API changes
     * `MINOR` - backwards-compatible functionality additions
