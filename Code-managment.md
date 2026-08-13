@@ -1,4 +1,4 @@
-**Writing code:**
+## Writing code
 * Follow language-specific style (Bash, Python, R):
   * Naming convention:
     * Unambiguous and meaningful names (`sequence_id` instead of `id`, `line_count`, `pairwise_aln` instead of `var1` or `p1`, etc.)
@@ -19,7 +19,7 @@
   * Check if the code works before pushing to main
   * Create tests to ensure functionality is intact
 
-**Code documentation:**
+## Code documentation
 * Comments:
   * A description, usage, and purpose at the top of the file
   * Define code functions
@@ -39,7 +39,7 @@
 * API docs
 * Deprecated or unsupported packages should be replaced.
 
-**Reproducibility**
+## Reproducibility
 * Environment configuration files must be maintained.
 * It shall not depend on:
   * Individual knowledge
@@ -47,7 +47,7 @@
   * Manual interventions
   * Undocumented procedures
 
-**Version Control Rules**
+## Version Control Rules
 * Every repository must have:
   * designated owner
   * repository description
@@ -66,6 +66,6 @@
     * `MINOR` - backwards-compatible functionality additions
     * `PATCH` - backward-compatible bug fixes and optimizations
 
-**Sharing:**
+## Sharing
 * Public repository link
 * Publication about the application (for big projects)
