@@ -80,7 +80,7 @@
 - Urtė Vizgirdaitė (GD)
 - Emilija Ivanauskaitė (GD)
   - Email: emilija.ivanauskaite@mif.stud.vu.lt
-  - Class / Interest: Dry lab. 2nd year - Bioinformatics BSc
+  - Class / Interest: Dry lab. 3rd year - Bioinformatics BSc
   - Handles: [Github](https://github.com/Emi-iv)
 ## Alumni
 
