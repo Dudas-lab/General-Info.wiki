@@ -78,6 +78,9 @@
   - Class / Interest: Dry lab. 1nd year - Biochemistry BSc, Bioinformatics (Minor studies)
   - Handles: [Github](https://github.com/rovasjustinas)
 - Urtė Vizgirdaitė (GD)
+  - Email: urte.vizgirdaite@gmc.stud.vu.lt
+  - Class / Interest: Wet lab. 3rd year - Microbiology BSc, Business administration (minor studies)
+  - Handles: 
 - Emilija Ivanauskaitė (GD)
   - Email: emilija.ivanauskaite@mif.stud.vu.lt
   - Class / Interest: Dry lab. 3rd year - Bioinformatics BSc
