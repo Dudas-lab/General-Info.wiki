@@ -85,6 +85,10 @@
   - Email: emilija.ivanauskaite@mif.stud.vu.lt
   - Class / Interest: Dry lab. 3rd year - Bioinformatics BSc
   - Handles: [Github](https://github.com/Emi-iv)
+- Ketrin Kurilo (MG)
+  - Email: ketrin.kurilo@mif.stud.vu.lt
+  - Class / Interest: Dry lab. 3rd year - Bioinformatics BSc
+  - Handles: [Github](https://github.com/Citrinka)
 ## Alumni
 
 ### MSc students
