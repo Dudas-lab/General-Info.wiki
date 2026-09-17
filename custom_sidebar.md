@@ -42,6 +42,7 @@ This page is dedicated to wet lab help.
   <li><a href="Waste-Disposal">Waste Disposal</a></li>
   <li><a href="Ordering-Inventory">Ordering & Inventory</a></li>
   <li><a href="Cleaning-Maintenance">Cleaning & Maintenance</a></li>
+  <li><a href="Printers">Cleaning & Maintenance</a></li>
 </ul>
 
 <h2>Suppliers</h2>
