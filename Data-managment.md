@@ -1,7 +1,7 @@
-# Data managment
+# Data management
 ## *GOLDEN RULE: DON'T DELETE FILES BEFORE PUBLICATION*
 
-## Data hierchy 
+## 1. Data hierarchy 
 
 ```
 Project_ID/
@@ -34,11 +34,11 @@ Project_ID/
 | `shared_results/` | Reviewed, combined project-wide results: final figures, merged tables, presentation files, and manuscript-ready outputs | Store only agreed, stable outputs—not personal analyses or unreviewed drafts |
 
 
-## Data types
+## 2. Data types
 
 | Data category | Contents | Source | Canonical storage location |
 |---|---|---|---:|
-| Sample metadata | Sample ID, Accesion, location, organism, time, taxonomy id | Laboratory / external| [Path or repository] |
+| Sample metadata | Sample ID, Accession, location, organism, time, taxonomy id | Laboratory / external| [Path or repository] |
 | Raw sequencing data | Files and sequencing info in README | Sequencing provider / instrument | [Path or archive] |
 | Intermediate files | Pipeline info, initial files,  | Analysis pipeline | [Path] |
 | Final results | Pipeline info, descriptions, data used | Analysis pipeline | [Path/repository] |
@@ -46,9 +46,9 @@ Project_ID/
 | Containers / environments | Publication id, usage cases, codes and workflows it is used in | Lab | [Registry/repository] |
 
 
-## Data storage 
+## 3. Data storage 
 
-## Long-term vs short-term storage
+## 3.1 Long-term vs short-term storage
 
 ### Long-term storage
 
@@ -71,7 +71,7 @@ Store files that are original, final, difficult to recreate, or required for rep
   - Small figures used in documentation or publications
   - Do **not** upload raw sequencing data, large intermediate files, sensitive data, or passwords/API keys
 
-- **External hard drive** — for large files:
+- **External hard drive** — for large files (the lab has a huge HDD, inquire the PIs if you need to store something):
   - Original raw sequencing data, such as `FASTQ.gz`
   - Large final processed datasets
   - Genome assemblies and annotations
@@ -102,7 +102,7 @@ Store files that are actively being used, can be regenerated, or do not need per
   - Uncompressed duplicates of archived compressed data
   - Temporary alignment/sorting files that can be recreated
 
-## Naming convention
+## 4. Naming convention
 
 Use descriptive, machine-readable names. Avoid spaces, ambiguous dates, and terms such as `final`, `final2`, or `new`.
 
@@ -118,3 +118,41 @@ ACHRO_2026_all-isolates_variants_snippy-v4.6.0.vcf.gz
 ACHRO_2026_gwas_pyseer-kmers_v1.2.tsv
 ACHRO_2026_qc-summary_20260812.html
 ```
+
+## 5. Operating systems
+
+Project data may be accessed using Linux/HPC, Windows, macOS, and WSL. To avoid compatibility problems.
+* Use UTF-8 encoding for text-based files
+* Simple filenames containing only letters, numbers, underscores, hyphens, and periods
+* Avoid spaces, special characters, and filenames that differ only by upper/lower case
+* Use ISO-style dates (`YYYYMMDD`) in filenames
+* For shared metadata and tabular data, prefer open text-based formats such as `.csv` or `.tsv`, as these are readable across operating systems and can be used directly in most data-analysis tools
+* Use `.xlsx` only when spreadsheet formatting, multiple sheets, or data-validation features are specifically needed.
+
+## 5. Templates and platforms
+
+You may use this template for metadata storage
+
+**! NOTE: this template will probably not fit all of your needs, so tweak according to your needs!**
+
+This format works on excel and its alternatives, use when you computer can handle the interface load.
+[Template.lab.xlsx](https://github.com/user-attachments/files/32381518/Template.lab.xlsx)
+
+This format is text based, best used when the data is too much to be opened via interface tools.
+[Template.lab.csv](https://github.com/user-attachments/files/32381522/Template.lab.csv)
+[Explanation.lab.csv](https://github.com/user-attachments/files/32381525/Explanation.lab.csv)
+
+
+You can use these tools/platforms for data storage/sharing/collaborating:
+[Google sheets](https://docs.google.com/spreadsheets) - As of the great onedrive VU storage recession it offers way more storage.
+[Microsoft Excel](https://excel.cloud.microsoft/create/en/spreadsheet-maker/) - As per VU policy you can get [free MicrosoftOffice365](https://www.vu.lt/it/paslaugos/elektroninis-pastas/office-365). (Be aware that students get 10GB of storage on onedrive while personnel get 50GB) 
+
+## 6. Backups
+
+Important data must not exist in only one location. Raw data, metadata, and final results should have at least one additional backup copy (Ask Idas for a life lesson in not having a backup).
+
+- Back up new raw data asap.
+- Verify important transfers using checksums.
+- Keep the checksum file with the archived dataset, for example `checksums`.
+- Check that OneCloud synchronisation has completed, a sync icon alone is not enough for critical data.
+
