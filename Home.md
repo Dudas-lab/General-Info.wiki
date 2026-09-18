@@ -92,7 +92,7 @@
 - Emilis Andrašiūnas (GD)
   - Email: emilis.andrasiunas@gmc.stud.vu.lt
   - Class / Interest: Dry lab. 3rd year - Microbiology BSc
-## Alumni
+  - Handles: [Github](https://github.com/emilisandr), [LinkedIn](https://www.linkedin.com/in/emilis-andra%C5%A1i%C5%ABnas-652177350/)
 
 ### MSc students
 - Indrė Blagnytė (GD, 2024-2026, DataSci)
