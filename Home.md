@@ -89,6 +89,9 @@
   - Email: ketrin.kurilo@mif.stud.vu.lt
   - Class / Interest: Dry lab. 3rd year - Bioinformatics BSc
   - Handles: [Github](https://github.com/Citrinka)
+- Emilis Andrašiūnas (GD)
+  - Email: emilis.andrasiunas@gmc.stud.vu.lt
+  - Class / Interest: Dry lab. 3rd year - Microbiology BSc
 ## Alumni
 
 ### MSc students
