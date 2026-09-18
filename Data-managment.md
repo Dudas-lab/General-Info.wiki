@@ -142,9 +142,13 @@ This format is text based, best used when the data is too much to be opened via 
 [Template.lab.csv](https://github.com/user-attachments/files/32381522/Template.lab.csv)
 [Explanation.lab.csv](https://github.com/user-attachments/files/32381525/Explanation.lab.csv)
 
-
+______________________________________________________________________________________________________________________________________________
 You can use these tools/platforms for data storage/sharing/collaborating:
+
+
 [Google sheets](https://docs.google.com/spreadsheets) - As of the great onedrive VU storage recession it offers way more storage.
+
+
 [Microsoft Excel](https://excel.cloud.microsoft/create/en/spreadsheet-maker/) - As per VU policy you can get [free MicrosoftOffice365](https://www.vu.lt/it/paslaugos/elektroninis-pastas/office-365). (Be aware that students get 10GB of storage on onedrive while personnel get 50GB) 
 
 ## 6. Backups
