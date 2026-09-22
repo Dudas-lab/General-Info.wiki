@@ -67,7 +67,7 @@
   - Handles: [Github](https://github.com/matasmikulskis-stack)
 - Viktorija Ramonaitė (MG)
   - Email: viktorija.ramonaite@mif.stud.vu.lt
-  - Class / Interest: Dry lab. Bioinformatics BSc, 3rd year
+  - Class / Interest: Dry lab. Bioinformatics BSc, 4rd year
   - Handles: [Github](https://github.com/LunaMoonax), [LinkedIn](https://www.linkedin.com/in/viktorija-ramonaitė-aaa343219)
 - Lukas Pranskūnas (MG)
   - Email: lukas.pranskunas@gmc.stud.vu.lt
