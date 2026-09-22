@@ -75,7 +75,7 @@
   - Handles: [Github](https://github.com/Luck9ance)
 - Justinas Rovas (MG)
   - Email: justinas.rovas@chgf.stud.vu.lt
-  - Class / Interest: Dry lab. 1nd year - Biochemistry BSc, Bioinformatics (Minor studies)
+  - Class / Interest: Dry lab. 2nd year - Biochemistry BSc, Bioinformatics (Minor studies)
   - Handles: [Github](https://github.com/rovasjustinas)
 - Urtė Vizgirdaitė (GD)
   - Email: urte.vizgirdaite@gmc.stud.vu.lt
