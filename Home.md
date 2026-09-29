@@ -80,7 +80,7 @@
 - Urtė Vizgirdaitė (GD)
   - Email: urte.vizgirdaite@gmc.stud.vu.lt
   - Class / Interest: Wet lab. 3rd year - Microbiology BSc, Business administration (minor studies)
-  - Handles: 
+  - Handles: [Github](https://github.com/vizgirdaite)
 - Emilija Ivanauskaitė (GD)
   - Email: emilija.ivanauskaite@mif.stud.vu.lt
   - Class / Interest: Dry lab. 3rd year - Bioinformatics BSc
