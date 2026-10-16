@@ -51,7 +51,10 @@
   - Email: idas.jasaitis@gmc.stud.vu.lt
   - Class / Interest: Drylab. Bioinformatics MSc. Working on <i> Achromobacter spp. </i> antibiotic resistance GWAS. 
   - Handles: [Github](https://github.com/ChlorIdas)
-
+- Arina Ivanova (MG)
+  - Email: arina.ivanova@gmc.stud.vu.lt
+  - Class / Interest: Drylab. Bioinformatics MSc.
+  - Handles: [Github](https://github.com/Aegithalus), [LinkedIn](www.linkedin.com/in/arina-ivanova-71b796338)
 ## BSc students
 - Aušrinė Žvirblytė (GD)
   - Email: ausrine.zvirblyte@gmc.stud.vu.lt
