@@ -68,4 +68,8 @@ Auginamos 37 °C inkubatoriuje
 5) Centrifuguojama 2 min. 200 g.
 6) Atsargiai nusiurbiamas supernatantas.
 7) Ląst. resuspenduojamos terpėje 1 ml (Jei ląst. daug, tai įpilami 2-3 ml, po to, kai įpilamas 1 ml)
-8) Tada jei reikia 300 μl nupilama skaičiavimui su CEDEX, jei ne ląst. splitinamos paimant reikiamą tūrį ir jį išleidžiant į šulinėlį ar flaską su terpe.      
+8) Tada jei reikia 300 μl nupilama skaičiavimui su CEDEX, jei ne ląst. splitinamos paimant reikiamą tūrį ir jį išleidžiant į šulinėlį ar flaską su terpe.
+
+# Mosquito sample preparation
+
+      
