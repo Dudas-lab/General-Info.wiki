@@ -188,11 +188,11 @@ Elute the purified RNA using 50 µL of DNase/RNase-free water, following the man
 
 Label the RNA eluate with the corresponding sample identifier.
 
-6. RNA Storage
+Step 6. RNA Storage
 
 Store the extracted RNA under appropriate conditions until further molecular analysis. For long-term storage, −80 °C is recommended. Minimise repeated freeze–thaw cycles.
 
-7. Quality Control and Good Laboratory Practice
+Step 7. Quality Control and Good Laboratory Practice
 
 Maintain clear sample identifiers throughout homogenization, lysate storage, and RNA extraction.
 
@@ -204,4 +204,119 @@ Include appropriate extraction controls when required by the downstream experime
 
 Record the sample IDs, extraction date, kit lot number, operator, elution volume, and any deviations from the protocol in the laboratory records.
 
-      
+# RT-qPCR Detection of WuMV-6 Using NP and Hyp1 Targets
+
+## Reagents and consumables
+
+gPath-ID™ One-Step RT-PCR Reagents (Thermo Fisher Scientific, Massachusetts, USA; Cat. No. AM1005)
+
+Target-specific forward and reverse primers for NP and Hyp1
+
+Target-specific fluorescent probes for NP and Hyp1
+
+Nuclease-free water
+
+RNase-free PCR tubes or plates compatible with the instrument
+
+Optical seals or caps compatible with the PCR system
+
+Filtered pipette tips
+
+## Equipment
+
+uantStudio 5 Real-Time PCR System (Applied Biosystems, Thermo Fisher Scientific, Massachusetts, USA)
+
+Calibrated micropipettes
+
+Appropriate equipment for handling and preparing RNA and PCR reagents
+
+## Primer and Probe Information
+
+The assay uses target-specific primers and hydrolysis probes designed to detect the NP and Hyp1 genomic regions of WuMV-6.
+
+## Procedure
+
+Step 1. Prepare the RT-qPCR reaction
+
+Prepare each reaction in a final volume of 25 µL.
+
+The final reaction concentrations are:
+
+Template RNA: 2.5 µL per reaction
+
+Forward primer: 200 nM
+
+Reverse primer: 200 nM
+
+Probe: 120 nM
+
+Use AgPath-ID™ One-Step RT-PCR Reagents according to the manufacturer's instructions. Include the appropriate reagents for reverse transcription and PCR amplification, and make up the reaction to a final volume of 25 µL.
+
+Prepare the reaction mixture using clean technique to minimise contamination. Add the RNA template to the prepared reaction mixture and ensure that all components are thoroughly mixed before loading the reaction plate or tubes.
+
+Step 2. Set up the assay targets
+
+Set up the NP and Hyp1 assays using their respective primer–probe combinations.
+
+Hyp1 assay: Detect fluorescence in the FAM channel.
+
+NP assay: Detect fluorescence in the HEX/VIC channel.
+
+The assays were performed in triplicate to assess reproducibility. Use the same number of technical replicates for each sample and target within an experiment.
+
+Include appropriate positive and negative controls according to the laboratory's established assay workflow.
+
+tep 3. Configure the QuantStudio 5 instrument
+
+Load the prepared reaction plate or tubes into the QuantStudio 5 Real-Time PCR System.
+
+Configure the experiment for one-step RT-qPCR.
+
+Assign the appropriate fluorescence reporter to each target:
+
+Hyp1: FAM
+
+NP: HEX/VIC
+
+Enter the thermal cycling programme described below.
+
+Configure fluorescence acquisition at the end of the annealing/extension step in each cycle.
+
+Review the instrument settings before starting the run.
+
+
+## Thermal Cycling Conditions
+
+Use the following thermal cycling programme.
+
+an initial reverse transcription step at 45°C for 10 min, followed by reverse transcriptase inactivation and initial denaturation at 95°C for 10 min. This was followed by 40 cycles of target amplification, with each cycle consisting of denaturation at 95°C for 15 s and combined annealing/extension at 60°C for 45 s. Fluorescence data were collected at the end of the extension step in each cycle at FAM and HEX/VIC channels for Hyp1 and NP respectively. 
+
+## Data Collection and Interpretation
+
+After the run, review the amplification plots and fluorescence data for both targets.
+
+Assess the amplification curves for the NP and Hyp1 assays in their respective fluorescence channels.
+
+Review the technical replicates for consistency.
+
+Evaluate the sample results in conjunction with the positive and negative controls and the laboratory's established interpretation criteria.
+
+Record the results, including amplification status and Cq values where applicable, in the laboratory records.
+
+Do not interpret a sample solely on the basis of an isolated amplification signal. Confirm that the run controls and assay-specific acceptance criteria are satisfactory before reporting the result.
+
+##  Quality Control and Good Laboratory Practice
+
+Use appropriate positive and negative controls for each run.
+
+Minimise cross-contamination by separating reaction preparation from post-amplification handling.
+
+Use filtered pipette tips and change tips between samples and reagents.
+
+Maintain consistent reaction volumes and primer/probe concentrations.
+
+Perform reactions in triplicate when following the described assay setup.
+
+Record the sample IDs, run date, operator, reagent and oligonucleotide lot numbers, instrument settings, Cq values, and any deviations from the protocol.
+
+Document any changes to reagent concentrations or cycling conditions and assess their effects before adopting them for routine use.
