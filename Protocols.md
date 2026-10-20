@@ -96,4 +96,112 @@ RNase/DNase-free 1.5 mL microcentrifuge tubes
 
 Filtered pipette tips and appropriate pipettes
 
+## Equipment
+
+iRupt 24P Tissue Homogenizer (NEUATION, India; Cat. No. CH01-1111 EU/UK/AU)
+
+Refrigerated microcentrifuge capable of 12,000 rpm at 4 °C
+
+Microcentrifuge
+
+−80 °C freezer
+
+## Mosquito Pool Homogenization
+
+## Step 1. Prepare mosquito pools
+
+Retrieve mosquito samples from −80 °C storage.
+
+Confirm the morphological identification of each mosquito.
+
+Group mosquitoes into pools of five, ensuring that each pool contains mosquitoes from the same collection site, collection event, and sex.
+
+Label each homogenization tube with the appropriate sample or pool identifier.
+
+## Step 2. Homogenize mosquito pools
+
+Transfer five mosquitoes into a 2 mL homogenization tube containing three ceramic beads.
+
+Add 400 µL of DNA/RNA Shield to each tube.
+
+Homogenize using the iRupt 24P Tissue Homogenizer under the following conditions:
+
+Speed: 3,000 rpm
+
+Duration: 1 minute per cycle
+
+Number of cycles: 2
+
+Interval between cycles: 10 seconds
+
+Allow the homogenized samples to stand at room temperature for 1 minute.
+
+## Step 3. Clarify the homogenate
+
+Centrifuge the homogenized samples at 12,000 rpm for 10 minutes at 4 °C.
+
+Carefully transfer the supernatant into a new RNase/DNase-free 1.5 mL microcentrifuge tube without disturbing the pellet.
+
+Centrifuge the transferred supernatant again at 12,000 rpm for 10 minutes.
+
+Transfer the resulting clarified supernatant (lysate) to a labelled, RNase/DNase-free tube, avoiding any remaining debris.
+
+Store the clarified lysate at −80 °C until RNA extraction.
+
+## RNA Extraction
+
+Extraction kit: Zymo Research Quick-DNA/RNA Microprep Plus Kit (Cat. No. D7005).
+
+Perform RNA extraction according to the manufacturer's instructions. The following steps summarise the workflow used for mosquito lysates.
+
+Step 1. Lyse the sample
+
+Thaw the required clarified lysate under appropriate laboratory conditions.
+
+Mix the sample with an equal volume of the kit's DNA/RNA Lysis Buffer (1:1, v/v).
+
+Process the resulting mixture through a Zymo-Spin IC-XM Column according to the manufacturer's instructions.
+
+Step 2. Bind RNA to the column
+
+Collect the flow-through from the IC-XM column.
+
+Add an equal volume of 95–100% ethanol and mix thoroughly.
+
+Transfer the mixture to a Zymo-Spin IC Column.
+
+Proceed with the column-binding and centrifugation steps specified in the kit manufacturer's protocol.
+
+Step 3. Remove genomic DNA
+
+Perform DNase I treatment using the kit-provided reagents and the manufacturer's recommended procedure to remove residual genomic DNA.
+
+Step 4. Wash and elute RNA
+
+Wash the RNA-binding column using the supplied wash buffers, following the manufacturer's instructions.
+
+Perform any required additional centrifugation steps to remove residual wash buffer.
+
+Transfer the column to a clean collection tube, as directed by the kit protocol.
+
+Elute the purified RNA using 50 µL of DNase/RNase-free water, following the manufacturer's elution instructions.
+
+Label the RNA eluate with the corresponding sample identifier.
+
+6. RNA Storage
+
+Store the extracted RNA under appropriate conditions until further molecular analysis. For long-term storage, −80 °C is recommended. Minimise repeated freeze–thaw cycles.
+
+7. Quality Control and Good Laboratory Practice
+
+Maintain clear sample identifiers throughout homogenization, lysate storage, and RNA extraction.
+
+Use RNase/DNase-free consumables and change pipette tips between samples.
+
+Avoid disturbing the pellet during supernatant transfers.
+
+Include appropriate extraction controls when required by the downstream experimental design.
+
+Record the sample IDs, extraction date, kit lot number, operator, elution volume, and any deviations from the protocol in the laboratory records.
+
       
