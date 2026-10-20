@@ -70,6 +70,30 @@ Auginamos 37 °C inkubatoriuje
 7) Ląst. resuspenduojamos terpėje 1 ml (Jei ląst. daug, tai įpilami 2-3 ml, po to, kai įpilamas 1 ml)
 8) Tada jei reikia 300 μl nupilama skaičiavimui su CEDEX, jei ne ląst. splitinamos paimant reikiamą tūrį ir jį išleidžiant į šulinėlį ar flaską su terpe.
 
-# Mosquito sample preparation
+# Mosquito pool homogenization and RNA extraction 
+
+## Sample storage and preparation 
+
+Mosquito samples are stored at −80 °C until processing.
+
+Before homogenization, mosquitoes are morphologically identified and pooled according to collection site, collection event and sex. Each pool consists of five mosquitoes.
+
+## Materials and Equipment
+
+## Reagents and consumables
+
+DNA/RNA Shield (Zymo Research Corp., California, USA)
+
+Zymo Research Quick-DNA/RNA Microprep Plus Kit (Cat. No. D7005)
+
+DNase/RNase-free water
+
+2 mL homogenization tubes
+
+Three ceramic beads per homogenization tube
+
+RNase/DNase-free 1.5 mL microcentrifuge tubes
+
+Filtered pipette tips and appropriate pipettes
 
       
