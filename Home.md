@@ -55,6 +55,10 @@
   - Email: arina.ivanova@gmc.stud.vu.lt
   - Class / Interest: Drylab. Bioinformatics MSc.
   - Handles: [Github](https://github.com/Aegithalus), [LinkedIn](www.linkedin.com/in/arina-ivanova-71b796338)
+- Petras Radžiūnas (GD)
+  - Email: petras.radziunas@gmc.stud.vu.lt
+  - Class / Interest: Drylab. Bioinformatics MSc. 
+  - Handles: [Github](https://github.com/Pradzius)
 ## BSc students
 - Aušrinė Žvirblytė (GD)
   - Email: ausrine.zvirblyte@gmc.stud.vu.lt
