@@ -78,7 +78,7 @@
   - Handles: [Github](https://github.com/LunaMoonax), [LinkedIn](https://www.linkedin.com/in/viktorija-ramonaitė-aaa343219)
 - Lukas Pranskūnas (MG)
   - Email: lukas.pranskunas@gmc.stud.vu.lt
-  - Class / Interest: Dry lab. 2nd year - Molecular biology BSc, Bioinformatics (Minor studies)
+  - Class / Interest: Dry lab. 3rd year - Molecular biology BSc, Bioinformatics (Minor studies)
   - Handles: [Github](https://github.com/Luck9ance)
 - Justinas Rovas (MG)
   - Email: justinas.rovas@chgf.stud.vu.lt
